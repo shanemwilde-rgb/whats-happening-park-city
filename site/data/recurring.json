@@ -1,0 +1,213 @@
+{
+  "generatedAt": "2026-11-28T15:35:56-07:00",
+  "timezone": "America/Denver",
+  "events": [
+    {
+      "id": "mountain-tea-time",
+      "title": "Mountain Tea Time",
+      "start": null,
+      "end": null,
+      "allDay": false,
+      "venue": "Park City Desserts & Coffee",
+      "area": "401 Main Street",
+      "price": "$55 adults. $25 for children 9 and under. Gratuity included.",
+      "category": "recurring",
+      "imageUrl": "/whats-happening-park-city/photos/main-day.webp",
+      "detailPath": "#/recurring",
+      "sourceUrl": "https://historicparkcityutah.com/events/mountain-tea-time",
+      "pattern": "Every Monday–Thursday, 11:00 a.m.–1:00 p.m.",
+      "days": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "timeLabel": "11:00 a.m.–1:00 p.m."
+    },
+    {
+      "id": "bodega-appetizers",
+      "title": "Half-price appetizers at 710 Bodega",
+      "start": null,
+      "end": null,
+      "allDay": false,
+      "venue": "710 Bodega",
+      "area": "Main Street",
+      "price": "Half-price appetizers",
+      "category": "recurring",
+      "imageUrl": "/whats-happening-park-city/photos/night.webp",
+      "detailPath": "#/recurring",
+      "sourceUrl": "https://historicparkcityutah.com/events",
+      "pattern": "Every Tuesday–Thursday, 5:00–8:00 p.m.",
+      "days": [
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "timeLabel": "5:00–8:00 p.m."
+    },
+    {
+      "id": "alpine-tasting",
+      "title": "Private guided tasting at Alpine Distilling",
+      "start": null,
+      "end": null,
+      "allDay": false,
+      "venue": "Alpine Distilling",
+      "area": "364 Main Street",
+      "price": "$100 per person, plus tax and 22% gratuity. 21 and over.",
+      "category": "recurring",
+      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
+      "detailPath": "#/recurring",
+      "sourceUrl": "https://historicparkcityutah.com/events/private-guided-tasting-at-alpine-distilling",
+      "pattern": "Every Tuesday–Sunday, 3:00, 4:00, 5:00, or 6:00 p.m.",
+      "days": [
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday"
+      ],
+      "timeLabel": "3:00, 4:00, 5:00, or 6:00 p.m."
+    },
+    {
+      "id": "spur-live-music",
+      "title": "Live music at The Spur",
+      "start": null,
+      "end": null,
+      "allDay": false,
+      "venue": "The Spur Bar & Grill",
+      "area": "352 Main Street",
+      "price": "Cover not stated",
+      "category": "recurring",
+      "imageUrl": "/whats-happening-park-city/photos/night.webp",
+      "detailPath": "#/recurring",
+      "sourceUrl": "https://historicparkcityutah.com/events/live-music-nightly-at-the-spur",
+      "pattern": "Every Sunday–Wednesday, 7:00 p.m. · Every Thursday–Saturday, 8:00 p.m., then a late set",
+      "days": [
+        "sunday",
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "timeLabel": "7:00 p.m. · 8:00 p.m."
+    },
+    {
+      "id": "trivia-tuesdays",
+      "title": "Trivia Tuesdays",
+      "start": null,
+      "end": null,
+      "allDay": false,
+      "venue": "Collie's Sports Bar & Grill",
+      "area": "738 Main Street",
+      "price": "Free to play",
+      "category": "recurring",
+      "imageUrl": "/whats-happening-park-city/photos/night.webp",
+      "detailPath": "#/recurring",
+      "sourceUrl": "https://historicparkcityutah.com/events/trivia-tuesdays-at-collies-sports-bar-and-grill",
+      "pattern": "Every Tuesday, 7:00 p.m.",
+      "days": [
+        "tuesday"
+      ],
+      "timeLabel": "7:00 p.m."
+    },
+    {
+      "id": "gallery-stroll",
+      "title": "Park City Gallery Stroll",
+      "start": null,
+      "end": null,
+      "allDay": false,
+      "venue": "Historic Main Street galleries",
+      "area": "Main Street",
+      "price": "Free",
+      "category": "recurring",
+      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
+      "detailPath": "#/recurring",
+      "sourceUrl": "https://historicparkcityutah.com/events/park-city-gallery-stroll-november",
+      "pattern": "Last Friday of the month, 5:00–8:00 p.m.",
+      "days": [
+        "friday"
+      ],
+      "timeLabel": "5:00–8:00 p.m."
+    },
+    {
+      "id": "beat-sessions",
+      "title": "Beat Sessions",
+      "start": null,
+      "end": null,
+      "allDay": false,
+      "venue": "Downstairs",
+      "area": "625 Main Street",
+      "price": "Cover not stated. 21 and over.",
+      "category": "recurring",
+      "imageUrl": "/whats-happening-park-city/photos/night.webp",
+      "detailPath": "#/recurring",
+      "sourceUrl": "https://www.downstairsparkcity.com/",
+      "pattern": "Every Friday, 9:00 p.m.",
+      "days": [
+        "friday"
+      ],
+      "timeLabel": "9:00 p.m."
+    },
+    {
+      "id": "comedy-bar",
+      "title": "The Comedy Bar",
+      "start": null,
+      "end": null,
+      "allDay": false,
+      "venue": "Downstairs",
+      "area": "625 Main Street",
+      "price": "Ticket price not stated. 21 and over.",
+      "category": "recurring",
+      "imageUrl": "/whats-happening-park-city/photos/night.webp",
+      "detailPath": "#/recurring",
+      "sourceUrl": "https://www.downstairsparkcity.com/",
+      "pattern": "Every Friday and Saturday, 8:30 p.m. to close",
+      "days": [
+        "friday",
+        "saturday"
+      ],
+      "timeLabel": "8:30 p.m. to close"
+    },
+    {
+      "id": "set-saturdays",
+      "title": "Set Saturdays",
+      "start": null,
+      "end": null,
+      "allDay": false,
+      "venue": "Downstairs",
+      "area": "625 Main Street",
+      "price": "Cover not stated. 21 and over.",
+      "category": "recurring",
+      "imageUrl": "/whats-happening-park-city/photos/night.webp",
+      "detailPath": "#/recurring",
+      "sourceUrl": "https://www.downstairsparkcity.com/",
+      "pattern": "Every Saturday, doors 8:30 p.m.",
+      "days": [
+        "saturday"
+      ],
+      "timeLabel": "Doors 8:30 p.m."
+    },
+    {
+      "id": "karaoke-saturdays",
+      "title": "Karaoke Saturdays",
+      "start": null,
+      "end": null,
+      "allDay": false,
+      "venue": "Flanagan's on Main",
+      "area": "438 Main Street",
+      "price": "Cover not stated",
+      "category": "recurring",
+      "imageUrl": "/whats-happening-park-city/photos/night.webp",
+      "detailPath": "#/recurring",
+      "sourceUrl": "https://historicparkcityutah.com/events/karaoke-saturdays",
+      "pattern": "Every Saturday, 9:00 p.m.–1:00 a.m.",
+      "days": [
+        "saturday"
+      ],
+      "timeLabel": "9:00 p.m.–1:00 a.m."
+    }
+  ]
+}

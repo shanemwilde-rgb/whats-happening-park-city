@@ -1,4 +1,4 @@
-const CACHE = "whpc-v2";
+const CACHE = "whpc-v3";
 
 function scopeUrl(path) {
   return new URL(path, self.location).href;
@@ -17,6 +17,39 @@ self.addEventListener("activate", (event) => {
       .keys()
       .then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key))))
       .then(() => self.clients.claim()),
+  );
+});
+
+self.addEventListener("push", (event) => {
+  const payload = event.data ? event.data.json() : {};
+  const nested = payload.data && typeof payload.data === "object" ? payload.data : {};
+  const title = typeof payload.title === "string" && payload.title ? payload.title : "What's Happening Park City";
+  const body = typeof payload.body === "string" ? payload.body : "";
+  const url = typeof nested.url === "string" ? nested.url : typeof payload.url === "string" ? payload.url : "./";
+  event.waitUntil(
+    self.registration.showNotification(title, {
+      body,
+      icon: new URL("icons/icon-192.png", self.location).href,
+      badge: new URL("icons/icon-192.png", self.location).href,
+      data: { url },
+    }),
+  );
+});
+
+self.addEventListener("notificationclick", (event) => {
+  event.notification.close();
+  const target = new URL(event.notification.data?.url || "./", self.location).href;
+  event.waitUntil(
+    self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(async (windows) => {
+      const scope = self.registration.scope;
+      const open = windows.find((client) => client.url.startsWith(scope));
+      if (open) {
+        await open.focus();
+        if ("navigate" in open) await open.navigate(target);
+        return;
+      }
+      await self.clients.openWindow(target);
+    }),
   );
 });
 
