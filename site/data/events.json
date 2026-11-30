@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T02:35:17-07:00",
+  "generatedAt": "2026-11-30T02:32:02-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "yonder-mountain-2026",
@@ -9,20 +9,6 @@
     "operation-hope-toy-drive-2026"
   ],
   "events": [
-    {
-      "id": "pickpocket-film-2026",
-      "title": "The Only Living Pickpocket in New York",
-      "start": "2026-11-27T19:00:00-07:00",
-      "end": "2026-11-27T20:30:00-07:00",
-      "allDay": false,
-      "venue": "Jim Santy Auditorium",
-      "area": "1255 Park Avenue",
-      "price": "$8 general. $7 students and seniors. $6 members.",
-      "category": "arts",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/pickpocket-film-2026.webp",
-      "detailPath": "#/events/pickpocket-film-2026",
-      "sourceUrl": "https://parkcityfilm.org/film/the-only-living-pickpocket-in-new-york/"
-    },
     {
       "id": "snow-globe-stroll-2026",
       "title": "Snow Globe Stroll on Main Street",
@@ -458,20 +444,6 @@
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
     },
     {
-      "id": "egyptian-a-christmas-story-the-musical-3pm-matinee-2026-11-28",
-      "title": "A Christmas Story — The Musical",
-      "start": "2026-11-28T00:00:00-07:00",
-      "end": "2026-11-29T23:59:00-07:00",
-      "allDay": true,
-      "venue": "Egyptian Theatre",
-      "area": "328 Main Street",
-      "price": "Tickets — dollar amount not published",
-      "category": "music",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/egyptian-a-christmas-story-the-musical-3pm-matinee-2026-11-28.webp",
-      "detailPath": "#/events/egyptian-a-christmas-story-the-musical-3pm-matinee-2026-11-28",
-      "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
-    },
-    {
       "id": "beat-sessions-lavelle-2026",
       "title": "Beat Sessions with Lavelle Dupree",
       "start": "2026-12-04T21:00:00-07:00",
@@ -509,7 +481,7 @@
       "area": "625 Main Street",
       "price": "From $33.98, fees included. 21 and over.",
       "category": "nightlife",
-      "imageUrl": "/whats-happening-park-city/photos/night.webp",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/corey-obrien-2026.webp",
       "detailPath": "#/events/corey-obrien-2026",
       "sourceUrl": "https://historicparkcityutah.com/events/corey-obrien-at-the-comedy-bar-at-downstairs"
     },
@@ -523,7 +495,7 @@
       "area": "510 Main Street",
       "price": "Admission not stated",
       "category": "arts",
-      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/scott-toland-signing-2026.webp",
       "detailPath": "#/events/scott-toland-signing-2026",
       "sourceUrl": "https://historicparkcityutah.com/events/scott-r-toland-book-signing-at-dollys-bookstore"
     },
