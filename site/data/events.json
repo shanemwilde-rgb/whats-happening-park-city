@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:34:15-07:00",
+  "generatedAt": "2026-12-02T02:30:30-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "yonder-mountain-2026",
@@ -82,16 +82,16 @@
     {
       "id": "deer-valley-opening-2026",
       "title": "Deer Valley Opening Day",
-      "start": "2026-12-05T00:00:00-07:00",
-      "end": "2026-12-05T23:59:00-07:00",
-      "allDay": true,
+      "start": "2026-12-05T09:00:00-07:00",
+      "end": "2026-12-05T16:00:00-07:00",
+      "allDay": false,
       "venue": "Deer Valley",
       "area": "2250 Deer Valley Drive South",
-      "price": "Lift price not stated on the events page",
+      "price": "Lift price not stated",
       "category": "outdoors",
       "imageUrl": "/whats-happening-park-city/photos/deer-valley.webp",
       "detailPath": "#/events/deer-valley-opening-2026",
-      "sourceUrl": "https://www.visitparkcity.com/events/"
+      "sourceUrl": "https://www.parkrecord.com/2026/12/01/deer-valley-resort-is-ready-to-open-this-week/"
     },
     {
       "id": "santa-pub-crawl-2026",
@@ -523,23 +523,9 @@
       "area": "523 Main Street",
       "price": "$140 for both classes",
       "category": "community",
-      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/apres-mahjong-2026.webp",
       "detailPath": "#/events/apres-mahjong-2026",
       "sourceUrl": "https://historicparkcityutah.com/events/apres-mahjong"
-    },
-    {
-      "id": "firewood-hennessy-2026",
-      "title": "Fire & Fine Spirits at Firewood",
-      "start": "2026-12-01T19:00:00-07:00",
-      "end": "2026-12-01T19:00:00-07:00",
-      "allDay": false,
-      "venue": "Firewood",
-      "area": "306 Main Street",
-      "price": "$1,000 per guest, tax and gratuity included. 21 and over.",
-      "category": "food",
-      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
-      "detailPath": "#/events/firewood-hennessy-2026",
-      "sourceUrl": "https://historicparkcityutah.com/events/an-evening-of-fire-and-fine-spirits-firewood-x-maison-hennessy"
     }
   ]
 }
