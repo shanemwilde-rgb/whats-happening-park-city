@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:30:30-07:00",
+  "generatedAt": "2026-12-03T02:30:11-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "yonder-mountain-2026",
@@ -89,7 +89,7 @@
       "area": "2250 Deer Valley Drive South",
       "price": "Lift price not stated",
       "category": "outdoors",
-      "imageUrl": "/whats-happening-park-city/photos/deer-valley.webp",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/deer-valley-opening-2026.webp",
       "detailPath": "#/events/deer-valley-opening-2026",
       "sourceUrl": "https://www.parkrecord.com/2026/12/01/deer-valley-resort-is-ready-to-open-this-week/"
     },
@@ -106,20 +106,6 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/santa-pub-crawl-2026.webp",
       "detailPath": "#/events/santa-pub-crawl-2026",
       "sourceUrl": "https://historicparkcityutah.com/events/santa-pub-crawl"
-    },
-    {
-      "id": "library-stickrod-2026",
-      "title": "Artist Reception with Shea Stickrod",
-      "start": "2026-12-02T17:30:00-07:00",
-      "end": "2026-12-02T17:30:00-07:00",
-      "allDay": false,
-      "venue": "Park City Library",
-      "area": "1255 Park Avenue",
-      "price": "Fee not stated",
-      "category": "arts",
-      "imageUrl": "/whats-happening-park-city/photos/library.webp",
-      "detailPath": "#/events/library-stickrod-2026",
-      "sourceUrl": "https://parkcity.events.mylibrary.digital/"
     },
     {
       "id": "library-music-meetup-2026",
@@ -526,6 +512,20 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/apres-mahjong-2026.webp",
       "detailPath": "#/events/apres-mahjong-2026",
       "sourceUrl": "https://historicparkcityutah.com/events/apres-mahjong"
+    },
+    {
+      "id": "egyptian-aoife-o-donovan-2027-02-11",
+      "title": "Aoife O'Donovan",
+      "start": "2027-02-11T00:00:00-07:00",
+      "end": "2027-02-13T23:59:00-07:00",
+      "allDay": true,
+      "venue": "Egyptian Theatre",
+      "area": "328 Main Street",
+      "price": "Tickets — dollar amount not published",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/egyptian-aoife-o-donovan-2027-02-11.webp",
+      "detailPath": "#/events/egyptian-aoife-o-donovan-2027-02-11",
+      "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
     }
   ]
 }
