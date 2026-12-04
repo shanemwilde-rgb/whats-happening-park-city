@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:30:11-07:00",
+  "generatedAt": "2026-12-04T02:33:39-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "yonder-mountain-2026",
@@ -91,7 +91,7 @@
       "category": "outdoors",
       "imageUrl": "/whats-happening-park-city/photos/flyers/deer-valley-opening-2026.webp",
       "detailPath": "#/events/deer-valley-opening-2026",
-      "sourceUrl": "https://www.parkrecord.com/2026/12/01/deer-valley-resort-is-ready-to-open-this-week/"
+      "sourceUrl": "https://www.deervalley.com/media-room/112426-season-passholder-early-opening"
     },
     {
       "id": "santa-pub-crawl-2026",
@@ -484,20 +484,6 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/scott-toland-signing-2026.webp",
       "detailPath": "#/events/scott-toland-signing-2026",
       "sourceUrl": "https://historicparkcityutah.com/events/scott-r-toland-book-signing-at-dollys-bookstore"
-    },
-    {
-      "id": "mountain-hardwear-first-chair-2026",
-      "title": "First Chair at Mountain Hardwear",
-      "start": "2026-12-03T18:00:00-07:00",
-      "end": "2026-12-03T18:00:00-07:00",
-      "allDay": false,
-      "venue": "Mountain Hardwear",
-      "area": "580 Main Street, Suite 8",
-      "price": "Free",
-      "category": "community",
-      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
-      "detailPath": "#/events/mountain-hardwear-first-chair-2026",
-      "sourceUrl": "https://www.parkrecord.com/2026/11/11/mountain-hardwear-opens-first-north-american-brick-and-mortar-store-in-park-city/"
     },
     {
       "id": "apres-mahjong-2026",
