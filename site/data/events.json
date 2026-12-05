@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T02:33:39-07:00",
+  "generatedAt": "2026-12-05T02:30:25-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "yonder-mountain-2026",
     "deer-valley-opening-2026",
     "santa-pub-crawl-2026",
-    "beat-sessions-lavelle-2026",
-    "operation-hope-toy-drive-2026"
+    "operation-hope-toy-drive-2026",
+    "high-west-20th-2026"
   ],
   "events": [
     {
@@ -430,20 +430,6 @@
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
     },
     {
-      "id": "beat-sessions-lavelle-2026",
-      "title": "Beat Sessions with Lavelle Dupree",
-      "start": "2026-12-04T21:00:00-07:00",
-      "end": "2026-12-04T21:00:00-07:00",
-      "allDay": false,
-      "venue": "Downstairs",
-      "area": "625 Main Street",
-      "price": "$5 before fees. 21 and over.",
-      "category": "nightlife",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/beat-sessions-lavelle-2026.webp",
-      "detailPath": "#/events/beat-sessions-lavelle-2026",
-      "sourceUrl": "https://historicparkcityutah.com/events/beat-sessions-with-lavelle-dupree-at-downstairs"
-    },
-    {
       "id": "operation-hope-toy-drive-2026",
       "title": "Operation Hope Toy Drive",
       "start": "2026-12-05T18:30:00-07:00",
@@ -456,20 +442,6 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/operation-hope-toy-drive-2026.webp",
       "detailPath": "#/events/operation-hope-toy-drive-2026",
       "sourceUrl": "https://historicparkcityutah.com/events/operation-hope-toy-drive-with-dj-dolph-and-dj-bangarang-at-downstairs"
-    },
-    {
-      "id": "corey-obrien-2026",
-      "title": "Corey O'Brien at The Comedy Bar",
-      "start": "2026-12-04T19:00:00-07:00",
-      "end": "2026-12-04T19:00:00-07:00",
-      "allDay": false,
-      "venue": "Downstairs",
-      "area": "625 Main Street",
-      "price": "From $33.98, fees included. 21 and over.",
-      "category": "nightlife",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/corey-obrien-2026.webp",
-      "detailPath": "#/events/corey-obrien-2026",
-      "sourceUrl": "https://historicparkcityutah.com/events/corey-obrien-at-the-comedy-bar-at-downstairs"
     },
     {
       "id": "scott-toland-signing-2026",
@@ -512,6 +484,48 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/egyptian-aoife-o-donovan-2027-02-11.webp",
       "detailPath": "#/events/egyptian-aoife-o-donovan-2027-02-11",
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
+    },
+    {
+      "id": "egyptian-100th-anniversary-online-auction-2026-12-07",
+      "title": "100th Anniversary Online Auction",
+      "start": "2026-12-07T15:00:00-07:00",
+      "end": "2026-12-07T23:59:00-07:00",
+      "allDay": false,
+      "venue": "Egyptian Theatre",
+      "area": "328 Main Street",
+      "price": "Tickets — dollar amount not published",
+      "category": "arts",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/egyptian-100th-anniversary-online-auction-2026-12-07.webp",
+      "detailPath": "#/events/egyptian-100th-anniversary-online-auction-2026-12-07",
+      "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
+    },
+    {
+      "id": "high-west-20th-2026",
+      "title": "High West 20th anniversary party",
+      "start": "2026-12-05T18:30:00-07:00",
+      "end": "2026-12-05T21:30:00-07:00",
+      "allDay": false,
+      "venue": "High West Saloon",
+      "area": "703 Park Avenue",
+      "price": "$220, service charge and tax included. 21 and over.",
+      "category": "nightlife",
+      "imageUrl": "/whats-happening-park-city/photos/high-west.webp",
+      "detailPath": "#/events/high-west-20th-2026",
+      "sourceUrl": "https://historicparkcityutah.com/events/high-wests-20th-anniversary-party-at-high-west-saloon"
+    },
+    {
+      "id": "sips-on-the-slopes-2026",
+      "title": "Sips on the Slopes tasting class",
+      "start": "2026-12-06T14:00:00-07:00",
+      "end": "2026-12-06T14:00:00-07:00",
+      "allDay": false,
+      "venue": "Mountain Town Olive Oil",
+      "area": "613 Main Street",
+      "price": "$90 per person. 20 seats.",
+      "category": "food",
+      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
+      "detailPath": "#/events/sips-on-the-slopes-2026",
+      "sourceUrl": "https://historicparkcityutah.com/events/sips-on-the-slopes-tasting-class-at-mountain-town-olive-oil"
     }
   ]
 }
