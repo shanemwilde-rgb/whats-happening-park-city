@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T02:30:25-07:00",
+  "generatedAt": "2026-12-06T02:30:09-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
-    "yonder-mountain-2026",
-    "deer-valley-opening-2026",
-    "santa-pub-crawl-2026",
-    "operation-hope-toy-drive-2026",
-    "high-west-20th-2026"
+    "holiday-singalong-2026",
+    "library-wallace-2026",
+    "lil-rel-howery-2026",
+    "park-silly-bazaar-2026",
+    "la-bola-negra-2026"
   ],
   "events": [
     {
@@ -80,48 +80,6 @@
       "sourceUrl": "https://www.visitparkcity.com/events/"
     },
     {
-      "id": "deer-valley-opening-2026",
-      "title": "Deer Valley Opening Day",
-      "start": "2026-12-05T09:00:00-07:00",
-      "end": "2026-12-05T16:00:00-07:00",
-      "allDay": false,
-      "venue": "Deer Valley",
-      "area": "2250 Deer Valley Drive South",
-      "price": "Lift price not stated",
-      "category": "outdoors",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/deer-valley-opening-2026.webp",
-      "detailPath": "#/events/deer-valley-opening-2026",
-      "sourceUrl": "https://www.deervalley.com/media-room/112426-season-passholder-early-opening"
-    },
-    {
-      "id": "santa-pub-crawl-2026",
-      "title": "Santa Pub Crawl",
-      "start": "2026-12-05T18:00:00-07:00",
-      "end": "2026-12-05T18:00:00-07:00",
-      "allDay": false,
-      "venue": "Main Street",
-      "area": "Park City",
-      "price": "Free with a new toy. $15 without one. 21 and over.",
-      "category": "nightlife",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/santa-pub-crawl-2026.webp",
-      "detailPath": "#/events/santa-pub-crawl-2026",
-      "sourceUrl": "https://historicparkcityutah.com/events/santa-pub-crawl"
-    },
-    {
-      "id": "library-music-meetup-2026",
-      "title": "Music Meetup",
-      "start": "2026-12-05T11:00:00-07:00",
-      "end": "2026-12-05T11:00:00-07:00",
-      "allDay": false,
-      "venue": "Park City Library",
-      "area": "1255 Park Avenue",
-      "price": "Fee not stated",
-      "category": "music",
-      "imageUrl": "/whats-happening-park-city/photos/library.webp",
-      "detailPath": "#/events/library-music-meetup-2026",
-      "sourceUrl": "https://parkcity.events.mylibrary.digital/"
-    },
-    {
       "id": "library-gingerbread-2026",
       "title": "Gingerbread Jimmi House Competition",
       "start": "2026-12-07T18:00:00-07:00",
@@ -185,11 +143,11 @@
       "allDay": false,
       "venue": "Egyptian Theatre",
       "area": "328 Main Street",
-      "price": "Tickets — dollar amount not published",
+      "price": "House seats $35–$45 adult, $30–$40 youth. Preferred and cabaret cost more.",
       "category": "family",
       "imageUrl": "/whats-happening-park-city/photos/flyers/holiday-singalong-2026.webp",
       "detailPath": "#/events/holiday-singalong-2026",
-      "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
+      "sourceUrl": "https://tickets.egyptiantheatrecompany.org/location/egyptian-theatre-park-city"
     },
     {
       "id": "library-wallace-2026",
@@ -430,34 +388,6 @@
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
     },
     {
-      "id": "operation-hope-toy-drive-2026",
-      "title": "Operation Hope Toy Drive",
-      "start": "2026-12-05T18:30:00-07:00",
-      "end": "2026-12-05T18:30:00-07:00",
-      "allDay": false,
-      "venue": "Downstairs",
-      "area": "625 Main Street",
-      "price": "$10 before fees. 21 and over.",
-      "category": "nightlife",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/operation-hope-toy-drive-2026.webp",
-      "detailPath": "#/events/operation-hope-toy-drive-2026",
-      "sourceUrl": "https://historicparkcityutah.com/events/operation-hope-toy-drive-with-dj-dolph-and-dj-bangarang-at-downstairs"
-    },
-    {
-      "id": "scott-toland-signing-2026",
-      "title": "Scott R. Toland book signing",
-      "start": "2026-12-05T14:00:00-07:00",
-      "end": "2026-12-05T14:00:00-07:00",
-      "allDay": false,
-      "venue": "Dolly's Bookstore",
-      "area": "510 Main Street",
-      "price": "Admission not stated",
-      "category": "arts",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/scott-toland-signing-2026.webp",
-      "detailPath": "#/events/scott-toland-signing-2026",
-      "sourceUrl": "https://historicparkcityutah.com/events/scott-r-toland-book-signing-at-dollys-bookstore"
-    },
-    {
       "id": "apres-mahjong-2026",
       "title": "Après Mahjong beginner lessons",
       "start": "2026-12-01T18:00:00-07:00",
@@ -500,20 +430,6 @@
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
     },
     {
-      "id": "high-west-20th-2026",
-      "title": "High West 20th anniversary party",
-      "start": "2026-12-05T18:30:00-07:00",
-      "end": "2026-12-05T21:30:00-07:00",
-      "allDay": false,
-      "venue": "High West Saloon",
-      "area": "703 Park Avenue",
-      "price": "$220, service charge and tax included. 21 and over.",
-      "category": "nightlife",
-      "imageUrl": "/whats-happening-park-city/photos/high-west.webp",
-      "detailPath": "#/events/high-west-20th-2026",
-      "sourceUrl": "https://historicparkcityutah.com/events/high-wests-20th-anniversary-party-at-high-west-saloon"
-    },
-    {
       "id": "sips-on-the-slopes-2026",
       "title": "Sips on the Slopes tasting class",
       "start": "2026-12-06T14:00:00-07:00",
@@ -526,6 +442,104 @@
       "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
       "detailPath": "#/events/sips-on-the-slopes-2026",
       "sourceUrl": "https://historicparkcityutah.com/events/sips-on-the-slopes-tasting-class-at-mountain-town-olive-oil"
+    },
+    {
+      "id": "lil-rel-howery-2026",
+      "title": "Lil Rel Howery at The Comedy Bar",
+      "start": "2026-12-11T18:30:00-07:00",
+      "end": "2026-12-12T20:00:00-07:00",
+      "allDay": false,
+      "venue": "Downstairs",
+      "area": "625 Main Street",
+      "price": "From $53.19, fees included. 21 and over.",
+      "category": "nightlife",
+      "imageUrl": "/whats-happening-park-city/photos/night.webp",
+      "detailPath": "#/events/lil-rel-howery-2026",
+      "sourceUrl": "https://historicparkcityutah.com/events/lil-rel-howery-at-the-comedy-bar-at-downstairs"
+    },
+    {
+      "id": "beat-sessions-branden-2026",
+      "title": "Beat Sessions with Branden Estrada",
+      "start": "2026-12-11T21:00:00-07:00",
+      "end": "2026-12-11T21:00:00-07:00",
+      "allDay": false,
+      "venue": "Downstairs",
+      "area": "625 Main Street",
+      "price": "$5 before fees. 21 and over.",
+      "category": "nightlife",
+      "imageUrl": "/whats-happening-park-city/photos/night.webp",
+      "detailPath": "#/events/beat-sessions-branden-2026",
+      "sourceUrl": "https://historicparkcityutah.com/events/beat-sessions-with-branden-estrada-at-downstairs-2"
+    },
+    {
+      "id": "set-saturdays-bangarang-2026",
+      "title": "Set Saturdays with DJ Bangarang",
+      "start": "2026-12-12T21:00:00-07:00",
+      "end": "2026-12-12T21:00:00-07:00",
+      "allDay": false,
+      "venue": "Downstairs",
+      "area": "625 Main Street",
+      "price": "$10 before fees. 21 and over.",
+      "category": "nightlife",
+      "imageUrl": "/whats-happening-park-city/photos/night.webp",
+      "detailPath": "#/events/set-saturdays-bangarang-2026",
+      "sourceUrl": "https://historicparkcityutah.com/events/set-saturdays-with-dj-bangarang-at-downstairs-2"
+    },
+    {
+      "id": "park-silly-bazaar-2026",
+      "title": "Park Silly Holiday Bazaar",
+      "start": "2026-12-11T17:00:00-07:00",
+      "end": "2026-12-13T17:00:00-07:00",
+      "allDay": false,
+      "venue": "Sheraton Park City",
+      "area": "1895 Sidewinder Drive",
+      "price": "Free entry. Free parking.",
+      "category": "markets",
+      "imageUrl": "/whats-happening-park-city/photos/main-day.webp",
+      "detailPath": "#/events/park-silly-bazaar-2026",
+      "sourceUrl": "https://parksillysundaymarket.com/apply/winter-bazaar/"
+    },
+    {
+      "id": "la-bola-negra-2026",
+      "title": "La Bola Negra",
+      "start": "2026-12-11T19:00:00-07:00",
+      "end": "2026-12-13T21:40:00-07:00",
+      "allDay": false,
+      "venue": "Jim Santy Auditorium",
+      "area": "1255 Park Avenue",
+      "price": "Ticket price not published on the film page",
+      "category": "arts",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/la-bola-negra-2026.webp",
+      "detailPath": "#/events/la-bola-negra-2026",
+      "sourceUrl": "https://parkcityfilm.org/film/la-bola-negra/"
+    },
+    {
+      "id": "park-city-singers-2026",
+      "title": "Park City Singers Winter Concert",
+      "start": "2026-12-11T19:00:00-07:00",
+      "end": "2026-12-11T19:00:00-07:00",
+      "allDay": false,
+      "venue": "Park City Community Church",
+      "area": "4501 UT-224",
+      "price": "Adult and child tickets. Dollar amount not published.",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/kimball.webp",
+      "detailPath": "#/events/park-city-singers-2026",
+      "sourceUrl": "https://www.parkcitysingers.org/concerts"
+    },
+    {
+      "id": "treble-makers-christmas-2026",
+      "title": "It Feels Like Christmas",
+      "start": "2026-12-13T16:00:00-07:00",
+      "end": "2026-12-13T16:00:00-07:00",
+      "allDay": false,
+      "venue": "Park City Community Church",
+      "area": "4501 UT-224",
+      "price": "Adults $20. Children 12 and under $10.",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/kimball.webp",
+      "detailPath": "#/events/treble-makers-christmas-2026",
+      "sourceUrl": "https://parkcitytreblemakers.org/"
     }
   ]
 }
