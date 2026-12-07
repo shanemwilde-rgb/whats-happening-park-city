@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T02:30:09-07:00",
+  "generatedAt": "2026-12-07T02:28:37-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "holiday-singalong-2026",
@@ -50,20 +50,6 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/between-the-lines.webp",
       "detailPath": "#/events/between-the-lines",
       "sourceUrl": "https://kimballartcenter.org/exhibition/between-the-lines/"
-    },
-    {
-      "id": "yonder-mountain-2026",
-      "title": "Yonder Mountain String Band",
-      "start": "2026-12-03T20:00:00-07:00",
-      "end": "2026-12-03T22:00:00-07:00",
-      "allDay": false,
-      "venue": "Egyptian Theatre",
-      "area": "328 Main Street",
-      "price": "House seats from $45 Thu, $50 Fri and Sun, $55 Sat.",
-      "category": "music",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/yonder-mountain-2026.webp",
-      "detailPath": "#/events/yonder-mountain-2026",
-      "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows/event/yonder-mountain-string-band-456299"
     },
     {
       "id": "menorah-main-2026",
@@ -430,20 +416,6 @@
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
     },
     {
-      "id": "sips-on-the-slopes-2026",
-      "title": "Sips on the Slopes tasting class",
-      "start": "2026-12-06T14:00:00-07:00",
-      "end": "2026-12-06T14:00:00-07:00",
-      "allDay": false,
-      "venue": "Mountain Town Olive Oil",
-      "area": "613 Main Street",
-      "price": "$90 per person. 20 seats.",
-      "category": "food",
-      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
-      "detailPath": "#/events/sips-on-the-slopes-2026",
-      "sourceUrl": "https://historicparkcityutah.com/events/sips-on-the-slopes-tasting-class-at-mountain-town-olive-oil"
-    },
-    {
       "id": "lil-rel-howery-2026",
       "title": "Lil Rel Howery at The Comedy Bar",
       "start": "2026-12-11T18:30:00-07:00",
@@ -453,7 +425,7 @@
       "area": "625 Main Street",
       "price": "From $53.19, fees included. 21 and over.",
       "category": "nightlife",
-      "imageUrl": "/whats-happening-park-city/photos/night.webp",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/lil-rel-howery-2026.webp",
       "detailPath": "#/events/lil-rel-howery-2026",
       "sourceUrl": "https://historicparkcityutah.com/events/lil-rel-howery-at-the-comedy-bar-at-downstairs"
     },
@@ -467,7 +439,7 @@
       "area": "625 Main Street",
       "price": "$5 before fees. 21 and over.",
       "category": "nightlife",
-      "imageUrl": "/whats-happening-park-city/photos/night.webp",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/beat-sessions-branden-2026.webp",
       "detailPath": "#/events/beat-sessions-branden-2026",
       "sourceUrl": "https://historicparkcityutah.com/events/beat-sessions-with-branden-estrada-at-downstairs-2"
     },
@@ -481,7 +453,7 @@
       "area": "625 Main Street",
       "price": "$10 before fees. 21 and over.",
       "category": "nightlife",
-      "imageUrl": "/whats-happening-park-city/photos/night.webp",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/set-saturdays-bangarang-2026.webp",
       "detailPath": "#/events/set-saturdays-bangarang-2026",
       "sourceUrl": "https://historicparkcityutah.com/events/set-saturdays-with-dj-bangarang-at-downstairs-2"
     },
@@ -495,7 +467,7 @@
       "area": "1895 Sidewinder Drive",
       "price": "Free entry. Free parking.",
       "category": "markets",
-      "imageUrl": "/whats-happening-park-city/photos/main-day.webp",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/park-silly-bazaar-2026.webp",
       "detailPath": "#/events/park-silly-bazaar-2026",
       "sourceUrl": "https://parksillysundaymarket.com/apply/winter-bazaar/"
     },
@@ -540,6 +512,62 @@
       "imageUrl": "/whats-happening-park-city/photos/kimball.webp",
       "detailPath": "#/events/treble-makers-christmas-2026",
       "sourceUrl": "https://parkcitytreblemakers.org/"
+    },
+    {
+      "id": "giving-machine-2026",
+      "title": "Light the World Giving Machine",
+      "start": "2026-12-07T00:00:00-07:00",
+      "end": "2026-12-31T23:59:00-07:00",
+      "allDay": true,
+      "venue": "Snow Creek courtyard",
+      "area": "1500 Snow Creek Drive",
+      "price": "Free to visit. Gifts on the machine are $5–$150.",
+      "category": "community",
+      "imageUrl": "/whats-happening-park-city/photos/main-day.webp",
+      "detailPath": "#/events/giving-machine-2026",
+      "sourceUrl": "https://www.parkrecord.com/2026/11/13/giving-machine-shines-light-on-supporting-nonprofits-through-donations/"
+    },
+    {
+      "id": "north-pole-express-2026",
+      "title": "North Pole Express",
+      "start": "2026-12-07T17:00:00-07:00",
+      "end": "2026-12-07T17:00:00-07:00",
+      "allDay": false,
+      "venue": "Heber Valley Railroad",
+      "area": "450 South 600 West, Heber City",
+      "price": "Adult fares listed at $50, $55, $70, $100, or $130 by coach.",
+      "category": "family",
+      "imageUrl": "/whats-happening-park-city/photos/heber.webp",
+      "detailPath": "#/events/north-pole-express-2026",
+      "sourceUrl": "https://hebervalleyrr.antix.io/event/northpoleexpress"
+    },
+    {
+      "id": "the-glorias-2026",
+      "title": "The Glorias",
+      "start": "2026-12-10T19:00:00-07:00",
+      "end": "2026-12-10T19:00:00-07:00",
+      "allDay": false,
+      "venue": "Jim Santy Auditorium",
+      "area": "1255 Park Avenue",
+      "price": "Ticket price not published. Proceeds go to Gloria’s Foundation.",
+      "category": "arts",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/the-glorias-2026.webp",
+      "detailPath": "#/events/the-glorias-2026",
+      "sourceUrl": "https://parkcityfilm.org/film/the-glorias/"
+    },
+    {
+      "id": "alicia-stockman-2026",
+      "title": "Alicia Stockman",
+      "start": "2026-12-07T13:30:00-07:00",
+      "end": "2026-12-07T13:30:00-07:00",
+      "allDay": false,
+      "venue": "Park City Senior Center",
+      "area": "Park City",
+      "price": "Free",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/main-day.webp",
+      "detailPath": "#/events/alicia-stockman-2026",
+      "sourceUrl": "https://mountaintownmusic.org/band/alicia-stockman/"
     }
   ]
 }
