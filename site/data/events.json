@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T02:28:37-07:00",
+  "generatedAt": "2026-12-08T02:33:16-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "holiday-singalong-2026",
@@ -64,20 +64,6 @@
       "imageUrl": "/whats-happening-park-city/photos/night.webp",
       "detailPath": "#/events/menorah-main-2026",
       "sourceUrl": "https://www.visitparkcity.com/events/"
-    },
-    {
-      "id": "library-gingerbread-2026",
-      "title": "Gingerbread Jimmi House Competition",
-      "start": "2026-12-07T18:00:00-07:00",
-      "end": "2026-12-07T18:00:00-07:00",
-      "allDay": false,
-      "venue": "Park City Library",
-      "area": "1255 Park Avenue",
-      "price": "Fee not stated",
-      "category": "family",
-      "imageUrl": "/whats-happening-park-city/photos/library.webp",
-      "detailPath": "#/events/library-gingerbread-2026",
-      "sourceUrl": "https://parkcity.events.mylibrary.digital/"
     },
     {
       "id": "library-hawkwatch-2026",
@@ -193,17 +179,17 @@
     },
     {
       "id": "kurt-bestor-2026",
-      "title": "Kurt Bestor with Special Guests",
+      "title": "Kurt Bestor with The National Parks",
       "start": "2026-12-23T20:00:00-07:00",
       "end": "2026-12-23T20:00:00-07:00",
       "allDay": false,
       "venue": "Egyptian Theatre",
       "area": "328 Main Street",
-      "price": "Tickets — dollar amount not published",
+      "price": "House seats $50 Wed–Thu, $55 Fri. Preferred and cabaret cost more.",
       "category": "music",
       "imageUrl": "/whats-happening-park-city/photos/flyers/kurt-bestor-2026.webp",
       "detailPath": "#/events/kurt-bestor-2026",
-      "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
+      "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows/event/kurt-bestor-with-special-guests-limited-seating-available-462923"
     },
     {
       "id": "pcm-torchlight-2026",
@@ -402,20 +388,6 @@
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
     },
     {
-      "id": "egyptian-100th-anniversary-online-auction-2026-12-07",
-      "title": "100th Anniversary Online Auction",
-      "start": "2026-12-07T15:00:00-07:00",
-      "end": "2026-12-07T23:59:00-07:00",
-      "allDay": false,
-      "venue": "Egyptian Theatre",
-      "area": "328 Main Street",
-      "price": "Tickets — dollar amount not published",
-      "category": "arts",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/egyptian-100th-anniversary-online-auction-2026-12-07.webp",
-      "detailPath": "#/events/egyptian-100th-anniversary-online-auction-2026-12-07",
-      "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
-    },
-    {
       "id": "lil-rel-howery-2026",
       "title": "Lil Rel Howery at The Comedy Bar",
       "start": "2026-12-11T18:30:00-07:00",
@@ -523,7 +495,7 @@
       "area": "1500 Snow Creek Drive",
       "price": "Free to visit. Gifts on the machine are $5–$150.",
       "category": "community",
-      "imageUrl": "/whats-happening-park-city/photos/main-day.webp",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/giving-machine-2026.webp",
       "detailPath": "#/events/giving-machine-2026",
       "sourceUrl": "https://www.parkrecord.com/2026/11/13/giving-machine-shines-light-on-supporting-nonprofits-through-donations/"
     },
@@ -556,18 +528,46 @@
       "sourceUrl": "https://parkcityfilm.org/film/the-glorias/"
     },
     {
-      "id": "alicia-stockman-2026",
-      "title": "Alicia Stockman",
-      "start": "2026-12-07T13:30:00-07:00",
-      "end": "2026-12-07T13:30:00-07:00",
+      "id": "egyptian-100th-anniversary-online-auction-2026",
+      "title": "100th Anniversary Online Auction",
+      "start": "2026-12-08T00:00:00-07:00",
+      "end": "2026-12-23T20:15:00-07:00",
       "allDay": false,
-      "venue": "Park City Senior Center",
-      "area": "Park City",
-      "price": "Free",
-      "category": "music",
-      "imageUrl": "/whats-happening-park-city/photos/main-day.webp",
-      "detailPath": "#/events/alicia-stockman-2026",
-      "sourceUrl": "https://mountaintownmusic.org/band/alicia-stockman/"
+      "venue": "Egyptian Theatre",
+      "area": "328 Main Street",
+      "price": "Tickets — dollar amount not published",
+      "category": "arts",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/egyptian-100th-anniversary-online-auction-2026-12-14.webp",
+      "detailPath": "#/events/egyptian-100th-anniversary-online-auction-2026",
+      "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows/event/100th-anniversary-online-auction-469725"
+    },
+    {
+      "id": "christmas-alpacas-2026",
+      "title": "Celebrate with the Alpacas",
+      "start": "2026-12-12T13:00:00-07:00",
+      "end": "2026-12-12T15:00:00-07:00",
+      "allDay": false,
+      "venue": "Wasatch Back Alpacas",
+      "area": "1880 S. 2400 E., Heber City",
+      "price": "$10 per person",
+      "category": "family",
+      "imageUrl": "/whats-happening-park-city/photos/heber.webp",
+      "detailPath": "#/events/christmas-alpacas-2026",
+      "sourceUrl": "https://wasatchbackalpacas.com/farm-tours/seasonal-events/"
+    },
+    {
+      "id": "kamas-winterfest-2026",
+      "title": "Kamas WinterFest",
+      "start": "2026-12-11T17:00:00-07:00",
+      "end": "2026-12-12T17:00:00-07:00",
+      "allDay": false,
+      "venue": "Kamas City Event Center",
+      "area": "50 E. 400 S., Kamas",
+      "price": "Free. Free parking.",
+      "category": "markets",
+      "imageUrl": "/whats-happening-park-city/photos/kamas.webp",
+      "detailPath": "#/events/kamas-winterfest-2026",
+      "sourceUrl": "https://www.eventbrite.com/e/winterfest-tickets-2005714940379"
     }
   ]
 }
