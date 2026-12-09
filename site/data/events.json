@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:33:16-07:00",
+  "generatedAt": "2026-12-09T02:27:41-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "holiday-singalong-2026",
@@ -64,20 +64,6 @@
       "imageUrl": "/whats-happening-park-city/photos/night.webp",
       "detailPath": "#/events/menorah-main-2026",
       "sourceUrl": "https://www.visitparkcity.com/events/"
-    },
-    {
-      "id": "library-hawkwatch-2026",
-      "title": "Meet a Live Raptor",
-      "start": "2026-12-08T17:30:00-07:00",
-      "end": "2026-12-08T17:30:00-07:00",
-      "allDay": false,
-      "venue": "Park City Library",
-      "area": "1255 Park Avenue",
-      "price": "Fee not stated",
-      "category": "family",
-      "imageUrl": "/whats-happening-park-city/photos/library.webp",
-      "detailPath": "#/events/library-hawkwatch-2026",
-      "sourceUrl": "https://parkcity.events.mylibrary.digital/"
     },
     {
       "id": "library-charlas-2026",
@@ -360,20 +346,6 @@
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
     },
     {
-      "id": "apres-mahjong-2026",
-      "title": "Après Mahjong beginner lessons",
-      "start": "2026-12-01T18:00:00-07:00",
-      "end": "2026-12-08T20:00:00-07:00",
-      "allDay": false,
-      "venue": "LOCOCO Tasting Room",
-      "area": "523 Main Street",
-      "price": "$140 for both classes",
-      "category": "community",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/apres-mahjong-2026.webp",
-      "detailPath": "#/events/apres-mahjong-2026",
-      "sourceUrl": "https://historicparkcityutah.com/events/apres-mahjong"
-    },
-    {
       "id": "egyptian-aoife-o-donovan-2027-02-11",
       "title": "Aoife O'Donovan",
       "start": "2027-02-11T00:00:00-07:00",
@@ -568,6 +540,34 @@
       "imageUrl": "/whats-happening-park-city/photos/kamas.webp",
       "detailPath": "#/events/kamas-winterfest-2026",
       "sourceUrl": "https://www.eventbrite.com/e/winterfest-tickets-2005714940379"
+    },
+    {
+      "id": "soldier-hollow-continental-cup-2026",
+      "title": "FIS Continental Cup at Soldier Hollow",
+      "start": "2026-12-11T00:00:00-07:00",
+      "end": "2026-12-11T00:00:00-07:00",
+      "allDay": true,
+      "venue": "Soldier Hollow",
+      "area": "Midway",
+      "price": "Ticket price not published on the season calendar",
+      "category": "outdoors",
+      "imageUrl": "/whats-happening-park-city/photos/soldier-hollow.webp",
+      "detailPath": "#/events/soldier-hollow-continental-cup-2026",
+      "sourceUrl": "https://www.usskiandsnowboard.org/2026-27-events"
+    },
+    {
+      "id": "kimball-gingerbread-2026",
+      "title": "Family Friendly Gingerbread Houses",
+      "start": "2026-12-12T10:00:00-07:00",
+      "end": "2026-12-12T12:00:00-07:00",
+      "allDay": false,
+      "venue": "Kimball Art Center",
+      "area": "1251 Kearns Boulevard",
+      "price": "$45 per child ($35 plus a $10 material fee). Adults free.",
+      "category": "family",
+      "imageUrl": "/whats-happening-park-city/photos/kimball-art.webp",
+      "detailPath": "#/events/kimball-gingerbread-2026",
+      "sourceUrl": "https://kimballartcenter.org/classes/family-friendly-gingerbread-houses-3/"
     }
   ]
 }
