@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T16:19:08-07:00",
+  "generatedAt": "2026-12-10T02:33:24-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "holiday-singalong-2026",
@@ -64,20 +64,6 @@
       "imageUrl": "/whats-happening-park-city/photos/night.webp",
       "detailPath": "#/events/menorah-main-2026",
       "sourceUrl": "https://www.visitparkcity.com/events/"
-    },
-    {
-      "id": "library-charlas-2026",
-      "title": "Charlas en la Cocina",
-      "start": "2026-12-09T10:00:00-07:00",
-      "end": "2026-12-09T10:00:00-07:00",
-      "allDay": false,
-      "venue": "Park City Library",
-      "area": "1255 Park Avenue",
-      "price": "Fee not stated",
-      "category": "community",
-      "imageUrl": "/whats-happening-park-city/photos/library.webp",
-      "detailPath": "#/events/library-charlas-2026",
-      "sourceUrl": "https://parkcity.events.mylibrary.digital/"
     },
     {
       "id": "library-beads-2026",
@@ -565,9 +551,23 @@
       "area": "1251 Kearns Boulevard",
       "price": "$45 per child ($35 plus a $10 material fee). Adults free.",
       "category": "family",
-      "imageUrl": "/whats-happening-park-city/photos/kimball-art.webp",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/kimball-gingerbread-2026.webp",
       "detailPath": "#/events/kimball-gingerbread-2026",
       "sourceUrl": "https://kimballartcenter.org/classes/family-friendly-gingerbread-houses-3/"
+    },
+    {
+      "id": "egyptian-judy-collins-sweet-judy-blue-eyes-farewell-2027-02-18",
+      "title": "Judy Collins: Sweet Judy Blue Eyes",
+      "start": "2027-02-18T20:00:00-07:00",
+      "end": "2027-02-18T20:00:00-07:00",
+      "allDay": false,
+      "venue": "Egyptian Theatre",
+      "area": "328 Main Street",
+      "price": "House seats $45 Thu, $50 Fri, $55 Sat. Preferred and cabaret cost more.",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/egyptian-judy-collins-sweet-judy-blue-eyes-farewell-2027-02-18.webp",
+      "detailPath": "#/events/egyptian-judy-collins-sweet-judy-blue-eyes-farewell-2027-02-18",
+      "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows/event/judy-collins-sweet-judy-blue-eyes-farewell-462418"
     }
   ]
 }
