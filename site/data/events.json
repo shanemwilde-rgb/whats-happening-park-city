@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:30:26-07:00",
+  "generatedAt": "2026-12-12T02:28:06-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "holiday-singalong-2026",
@@ -344,20 +344,6 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/lil-rel-howery-2026.webp",
       "detailPath": "#/events/lil-rel-howery-2026",
       "sourceUrl": "https://historicparkcityutah.com/events/lil-rel-howery-at-the-comedy-bar-at-downstairs"
-    },
-    {
-      "id": "beat-sessions-branden-2026",
-      "title": "Beat Sessions with Branden Estrada",
-      "start": "2026-12-11T21:00:00-07:00",
-      "end": "2026-12-11T21:00:00-07:00",
-      "allDay": false,
-      "venue": "Downstairs",
-      "area": "625 Main Street",
-      "price": "$5 before fees. 21 and over.",
-      "category": "nightlife",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/beat-sessions-branden-2026.webp",
-      "detailPath": "#/events/beat-sessions-branden-2026",
-      "sourceUrl": "https://historicparkcityutah.com/events/beat-sessions-with-branden-estrada-at-downstairs-2"
     },
     {
       "id": "set-saturdays-bangarang-2026",
