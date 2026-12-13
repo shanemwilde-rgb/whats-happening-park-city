@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T02:28:06-07:00",
+  "generatedAt": "2026-12-13T02:30:16-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "holiday-singalong-2026",
-    "library-wallace-2026",
-    "lil-rel-howery-2026",
-    "park-silly-bazaar-2026",
-    "la-bola-negra-2026"
+    "giving-machine-2026",
+    "north-pole-express-2026",
+    "talent-for-murder-2026",
+    "alley-cats-2026"
   ],
   "events": [
     {
@@ -52,20 +52,6 @@
       "sourceUrl": "https://kimballartcenter.org/exhibition/between-the-lines/"
     },
     {
-      "id": "menorah-main-2026",
-      "title": "Grand Menorah Lighting & Parade",
-      "start": "2026-12-04T00:00:00-07:00",
-      "end": "2026-12-12T23:59:00-07:00",
-      "allDay": true,
-      "venue": "Main Street",
-      "area": "Park City",
-      "price": "Price not stated",
-      "category": "community",
-      "imageUrl": "/whats-happening-park-city/photos/night.webp",
-      "detailPath": "#/events/menorah-main-2026",
-      "sourceUrl": "https://www.visitparkcity.com/events/"
-    },
-    {
       "id": "holiday-singalong-2026",
       "title": "Holiday Sing-A-Long Spectacular",
       "start": "2026-12-11T20:00:00-07:00",
@@ -78,20 +64,6 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/holiday-singalong-2026.webp",
       "detailPath": "#/events/holiday-singalong-2026",
       "sourceUrl": "https://tickets.egyptiantheatrecompany.org/location/egyptian-theatre-park-city"
-    },
-    {
-      "id": "library-wallace-2026",
-      "title": "Wallace & Gromit Film",
-      "start": "2026-12-12T16:00:00-07:00",
-      "end": "2026-12-12T16:00:00-07:00",
-      "allDay": false,
-      "venue": "Park City Library",
-      "area": "1255 Park Avenue",
-      "price": "Fee not stated",
-      "category": "family",
-      "imageUrl": "/whats-happening-park-city/photos/library.webp",
-      "detailPath": "#/events/library-wallace-2026",
-      "sourceUrl": "https://parkcity.events.mylibrary.digital/"
     },
     {
       "id": "library-cardboard-2026",
@@ -332,34 +304,6 @@
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
     },
     {
-      "id": "lil-rel-howery-2026",
-      "title": "Lil Rel Howery at The Comedy Bar",
-      "start": "2026-12-11T18:30:00-07:00",
-      "end": "2026-12-12T20:00:00-07:00",
-      "allDay": false,
-      "venue": "Downstairs",
-      "area": "625 Main Street",
-      "price": "From $53.19, fees included. 21 and over.",
-      "category": "nightlife",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/lil-rel-howery-2026.webp",
-      "detailPath": "#/events/lil-rel-howery-2026",
-      "sourceUrl": "https://historicparkcityutah.com/events/lil-rel-howery-at-the-comedy-bar-at-downstairs"
-    },
-    {
-      "id": "set-saturdays-bangarang-2026",
-      "title": "Set Saturdays with DJ Bangarang",
-      "start": "2026-12-12T21:00:00-07:00",
-      "end": "2026-12-12T21:00:00-07:00",
-      "allDay": false,
-      "venue": "Downstairs",
-      "area": "625 Main Street",
-      "price": "$10 before fees. 21 and over.",
-      "category": "nightlife",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/set-saturdays-bangarang-2026.webp",
-      "detailPath": "#/events/set-saturdays-bangarang-2026",
-      "sourceUrl": "https://historicparkcityutah.com/events/set-saturdays-with-dj-bangarang-at-downstairs-2"
-    },
-    {
       "id": "park-silly-bazaar-2026",
       "title": "Park Silly Holiday Bazaar",
       "start": "2026-12-11T17:00:00-07:00",
@@ -386,20 +330,6 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/la-bola-negra-2026.webp",
       "detailPath": "#/events/la-bola-negra-2026",
       "sourceUrl": "https://parkcityfilm.org/film/la-bola-negra/"
-    },
-    {
-      "id": "park-city-singers-2026",
-      "title": "Park City Singers Winter Concert",
-      "start": "2026-12-11T19:00:00-07:00",
-      "end": "2026-12-11T19:00:00-07:00",
-      "allDay": false,
-      "venue": "Park City Community Church",
-      "area": "4501 UT-224",
-      "price": "Adult and child tickets. Dollar amount not published.",
-      "category": "music",
-      "imageUrl": "/whats-happening-park-city/photos/kimball.webp",
-      "detailPath": "#/events/park-city-singers-2026",
-      "sourceUrl": "https://www.parkcitysingers.org/concerts"
     },
     {
       "id": "treble-makers-christmas-2026",
@@ -458,34 +388,6 @@
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows/event/100th-anniversary-online-auction-469725"
     },
     {
-      "id": "christmas-alpacas-2026",
-      "title": "Celebrate with the Alpacas",
-      "start": "2026-12-12T13:00:00-07:00",
-      "end": "2026-12-12T15:00:00-07:00",
-      "allDay": false,
-      "venue": "Wasatch Back Alpacas",
-      "area": "1880 S. 2400 E., Heber City",
-      "price": "$10 per person",
-      "category": "family",
-      "imageUrl": "/whats-happening-park-city/photos/heber.webp",
-      "detailPath": "#/events/christmas-alpacas-2026",
-      "sourceUrl": "https://wasatchbackalpacas.com/farm-tours/seasonal-events/"
-    },
-    {
-      "id": "kamas-winterfest-2026",
-      "title": "Kamas WinterFest",
-      "start": "2026-12-11T17:00:00-07:00",
-      "end": "2026-12-12T17:00:00-07:00",
-      "allDay": false,
-      "venue": "Kamas City Event Center",
-      "area": "50 E. 400 S., Kamas",
-      "price": "Free. Free parking.",
-      "category": "markets",
-      "imageUrl": "/whats-happening-park-city/photos/kamas.webp",
-      "detailPath": "#/events/kamas-winterfest-2026",
-      "sourceUrl": "https://www.eventbrite.com/e/winterfest-tickets-2005714940379"
-    },
-    {
       "id": "soldier-hollow-continental-cup-2026",
       "title": "FIS Continental Cup at Soldier Hollow",
       "start": "2026-12-11T00:00:00-07:00",
@@ -500,20 +402,6 @@
       "sourceUrl": "https://www.usskiandsnowboard.org/2026-27-events"
     },
     {
-      "id": "kimball-gingerbread-2026",
-      "title": "Family Friendly Gingerbread Houses",
-      "start": "2026-12-12T10:00:00-07:00",
-      "end": "2026-12-12T12:00:00-07:00",
-      "allDay": false,
-      "venue": "Kimball Art Center",
-      "area": "1251 Kearns Boulevard",
-      "price": "$45 per child ($35 plus a $10 material fee). Adults free.",
-      "category": "family",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/kimball-gingerbread-2026.webp",
-      "detailPath": "#/events/kimball-gingerbread-2026",
-      "sourceUrl": "https://kimballartcenter.org/classes/family-friendly-gingerbread-houses-3/"
-    },
-    {
       "id": "egyptian-judy-collins-sweet-judy-blue-eyes-farewell-2027-02-18",
       "title": "Judy Collins: Sweet Judy Blue Eyes",
       "start": "2027-02-18T20:00:00-07:00",
@@ -526,6 +414,34 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/egyptian-judy-collins-sweet-judy-blue-eyes-farewell-2027-02-18.webp",
       "detailPath": "#/events/egyptian-judy-collins-sweet-judy-blue-eyes-farewell-2027-02-18",
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows/event/judy-collins-sweet-judy-blue-eyes-farewell-462418"
+    },
+    {
+      "id": "talent-for-murder-2026",
+      "title": "A Talent for Murder",
+      "start": "2026-12-18T19:00:00-07:00",
+      "end": "2026-12-18T19:00:00-07:00",
+      "allDay": false,
+      "venue": "Jim Santy Auditorium",
+      "area": "1255 Park Avenue",
+      "price": "Free",
+      "category": "arts",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/a-talent-for-murder-2026.webp",
+      "detailPath": "#/events/talent-for-murder-2026",
+      "sourceUrl": "https://parkcityfilm.org/film/a-talent-for-murder/"
+    },
+    {
+      "id": "alley-cats-2026",
+      "title": "Christmas with The Alley Cats",
+      "start": "2026-12-19T19:00:00-07:00",
+      "end": "2026-12-19T19:00:00-07:00",
+      "allDay": false,
+      "venue": "Avon Theater",
+      "area": "94 South Main Street, Heber City",
+      "price": "From $35 to $45",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/heber.webp",
+      "detailPath": "#/events/alley-cats-2026",
+      "sourceUrl": "https://www.hebervalleyentertainment.com/events/christmas-with-the-alley-cats-doo-wop"
     }
   ]
 }
