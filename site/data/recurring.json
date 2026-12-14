@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T02:30:16-07:00",
+  "generatedAt": "2026-12-14T02:30:43-07:00",
   "timezone": "America/Denver",
   "events": [
     {
@@ -44,30 +44,6 @@
         "thursday"
       ],
       "timeLabel": "5:00–8:00 p.m."
-    },
-    {
-      "id": "alpine-tasting",
-      "title": "Private guided tasting at Alpine Distilling",
-      "start": null,
-      "end": null,
-      "allDay": false,
-      "venue": "Alpine Distilling",
-      "area": "364 Main Street",
-      "price": "$100 per person, plus tax and 22% gratuity. 21 and over.",
-      "category": "recurring",
-      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
-      "detailPath": "#/recurring",
-      "sourceUrl": "https://historicparkcityutah.com/events/private-guided-tasting-at-alpine-distilling",
-      "pattern": "Every Tuesday–Sunday, 3:00, 4:00, 5:00, or 6:00 p.m.",
-      "days": [
-        "tuesday",
-        "wednesday",
-        "thursday",
-        "friday",
-        "saturday",
-        "sunday"
-      ],
-      "timeLabel": "3:00, 4:00, 5:00, or 6:00 p.m."
     },
     {
       "id": "spur-live-music",

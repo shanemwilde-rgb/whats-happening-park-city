@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T02:30:16-07:00",
+  "generatedAt": "2026-12-14T02:30:43-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "holiday-singalong-2026",
@@ -304,48 +304,6 @@
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
     },
     {
-      "id": "park-silly-bazaar-2026",
-      "title": "Park Silly Holiday Bazaar",
-      "start": "2026-12-11T17:00:00-07:00",
-      "end": "2026-12-13T17:00:00-07:00",
-      "allDay": false,
-      "venue": "Sheraton Park City",
-      "area": "1895 Sidewinder Drive",
-      "price": "Free entry. Free parking.",
-      "category": "markets",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/park-silly-bazaar-2026.webp",
-      "detailPath": "#/events/park-silly-bazaar-2026",
-      "sourceUrl": "https://parksillysundaymarket.com/apply/winter-bazaar/"
-    },
-    {
-      "id": "la-bola-negra-2026",
-      "title": "La Bola Negra",
-      "start": "2026-12-11T19:00:00-07:00",
-      "end": "2026-12-13T21:40:00-07:00",
-      "allDay": false,
-      "venue": "Jim Santy Auditorium",
-      "area": "1255 Park Avenue",
-      "price": "Ticket price not published on the film page",
-      "category": "arts",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/la-bola-negra-2026.webp",
-      "detailPath": "#/events/la-bola-negra-2026",
-      "sourceUrl": "https://parkcityfilm.org/film/la-bola-negra/"
-    },
-    {
-      "id": "treble-makers-christmas-2026",
-      "title": "It Feels Like Christmas",
-      "start": "2026-12-13T16:00:00-07:00",
-      "end": "2026-12-13T16:00:00-07:00",
-      "allDay": false,
-      "venue": "Park City Community Church",
-      "area": "4501 UT-224",
-      "price": "Adults $20. Children 12 and under $10.",
-      "category": "music",
-      "imageUrl": "/whats-happening-park-city/photos/kimball.webp",
-      "detailPath": "#/events/treble-makers-christmas-2026",
-      "sourceUrl": "https://parkcitytreblemakers.org/"
-    },
-    {
       "id": "giving-machine-2026",
       "title": "Light the World Giving Machine",
       "start": "2026-12-07T00:00:00-07:00",
@@ -388,20 +346,6 @@
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows/event/100th-anniversary-online-auction-469725"
     },
     {
-      "id": "soldier-hollow-continental-cup-2026",
-      "title": "FIS Continental Cup at Soldier Hollow",
-      "start": "2026-12-11T00:00:00-07:00",
-      "end": "2026-12-11T00:00:00-07:00",
-      "allDay": true,
-      "venue": "Soldier Hollow",
-      "area": "Midway",
-      "price": "Ticket price not published on the season calendar",
-      "category": "outdoors",
-      "imageUrl": "/whats-happening-park-city/photos/soldier-hollow.webp",
-      "detailPath": "#/events/soldier-hollow-continental-cup-2026",
-      "sourceUrl": "https://www.usskiandsnowboard.org/2026-27-events"
-    },
-    {
       "id": "egyptian-judy-collins-sweet-judy-blue-eyes-farewell-2027-02-18",
       "title": "Judy Collins: Sweet Judy Blue Eyes",
       "start": "2027-02-18T20:00:00-07:00",
@@ -439,7 +383,7 @@
       "area": "94 South Main Street, Heber City",
       "price": "From $35 to $45",
       "category": "music",
-      "imageUrl": "/whats-happening-park-city/photos/heber.webp",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/alley-cats-2026.webp",
       "detailPath": "#/events/alley-cats-2026",
       "sourceUrl": "https://www.hebervalleyentertainment.com/events/christmas-with-the-alley-cats-doo-wop"
     }
