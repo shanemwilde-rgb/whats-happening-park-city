@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:30:43-07:00",
+  "generatedAt": "2026-12-15T02:31:29-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "holiday-singalong-2026",
@@ -64,20 +64,6 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/holiday-singalong-2026.webp",
       "detailPath": "#/events/holiday-singalong-2026",
       "sourceUrl": "https://tickets.egyptiantheatrecompany.org/location/egyptian-theatre-park-city"
-    },
-    {
-      "id": "library-cardboard-2026",
-      "title": "Cardboard Winter Village",
-      "start": "2026-12-14T16:00:00-07:00",
-      "end": "2026-12-14T16:00:00-07:00",
-      "allDay": false,
-      "venue": "Park City Library",
-      "area": "1255 Park Avenue",
-      "price": "Fee not stated",
-      "category": "family",
-      "imageUrl": "/whats-happening-park-city/photos/library.webp",
-      "detailPath": "#/events/library-cardboard-2026",
-      "sourceUrl": "https://parkcity.events.mylibrary.digital/"
     },
     {
       "id": "library-grow-the-flow-2026",
@@ -386,6 +372,20 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/alley-cats-2026.webp",
       "detailPath": "#/events/alley-cats-2026",
       "sourceUrl": "https://www.hebervalleyentertainment.com/events/christmas-with-the-alley-cats-doo-wop"
+    },
+    {
+      "id": "library-christmas-story-2026",
+      "title": "A Christmas Story",
+      "start": "2026-12-22T16:00:00-07:00",
+      "end": "2026-12-22T16:00:00-07:00",
+      "allDay": false,
+      "venue": "Park City Library",
+      "area": "1255 Park Avenue",
+      "price": "Fee not stated",
+      "category": "family",
+      "imageUrl": "/whats-happening-park-city/photos/library.webp",
+      "detailPath": "#/events/library-christmas-story-2026",
+      "sourceUrl": "https://parkcity.events.mylibrary.digital/"
     }
   ]
 }
