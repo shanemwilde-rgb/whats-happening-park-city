@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T02:31:29-07:00",
+  "generatedAt": "2026-12-16T02:36:19-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "holiday-singalong-2026",
@@ -64,20 +64,6 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/holiday-singalong-2026.webp",
       "detailPath": "#/events/holiday-singalong-2026",
       "sourceUrl": "https://tickets.egyptiantheatrecompany.org/location/egyptian-theatre-park-city"
-    },
-    {
-      "id": "library-grow-the-flow-2026",
-      "title": "Grow the Flow",
-      "start": "2026-12-15T18:00:00-07:00",
-      "end": "2026-12-15T18:00:00-07:00",
-      "allDay": false,
-      "venue": "Park City Library",
-      "area": "1255 Park Avenue",
-      "price": "Fee not stated",
-      "category": "community",
-      "imageUrl": "/whats-happening-park-city/photos/library.webp",
-      "detailPath": "#/events/library-grow-the-flow-2026",
-      "sourceUrl": "https://parkcity.events.mylibrary.digital/"
     },
     {
       "id": "library-game-night-2026",
@@ -386,6 +372,20 @@
       "imageUrl": "/whats-happening-park-city/photos/library.webp",
       "detailPath": "#/events/library-christmas-story-2026",
       "sourceUrl": "https://parkcity.events.mylibrary.digital/"
+    },
+    {
+      "id": "egyptian-footloose-2027-02-24",
+      "title": "Footloose",
+      "start": "2027-02-24T19:30:00-07:00",
+      "end": "2027-02-24T19:30:00-07:00",
+      "allDay": false,
+      "venue": "Egyptian Theatre",
+      "area": "328 Main Street",
+      "price": "House seats $45–$55 adult, $40–$50 youth. Preferred and cabaret cost more.",
+      "category": "family",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/egyptian-footloose-2027-02-24.webp",
+      "detailPath": "#/events/egyptian-footloose-2027-02-24",
+      "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows/event/footloose-468259"
     }
   ]
 }
