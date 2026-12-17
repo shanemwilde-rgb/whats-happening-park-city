@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:36:19-07:00",
+  "generatedAt": "2026-12-17T02:28:39-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "holiday-singalong-2026",
@@ -386,6 +386,34 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/egyptian-footloose-2027-02-24.webp",
       "detailPath": "#/events/egyptian-footloose-2027-02-24",
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows/event/footloose-468259"
+    },
+    {
+      "id": "silver-sky-nights-2026",
+      "title": "Silver Sky Nights with Jeff Bordes",
+      "start": "2026-12-18T16:00:00-07:00",
+      "end": "2026-12-18T18:00:00-07:00",
+      "allDay": false,
+      "venue": "Canyons Village",
+      "area": "4000 Canyon Resort Drive",
+      "price": "Free",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
+      "detailPath": "#/events/silver-sky-nights-2026",
+      "sourceUrl": "https://mountaintownmusic.org/show/canyons-village-silver-sky-nights/"
+    },
+    {
+      "id": "holiday-cookie-stroll-2026",
+      "title": "Holiday Gallery & Cookie Stroll",
+      "start": "2026-12-18T17:00:00-07:00",
+      "end": "2026-12-18T20:00:00-07:00",
+      "allDay": false,
+      "venue": "Main Street galleries",
+      "area": "Historic Main Street",
+      "price": "Free",
+      "category": "arts",
+      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
+      "detailPath": "#/events/holiday-cookie-stroll-2026",
+      "sourceUrl": "https://historicparkcityutah.com/events/holiday-cookie-stroll"
     }
   ]
 }
