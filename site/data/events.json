@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T02:26:57-07:00",
+  "generatedAt": "2026-12-20T02:35:25-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
+    "snow-globe-stroll-2026",
+    "window-contest-2026",
     "holiday-singalong-2026",
     "giving-machine-2026",
-    "north-pole-express-2026",
-    "talent-for-murder-2026",
-    "alley-cats-2026"
+    "talent-for-murder-2026"
   ],
   "events": [
     {
@@ -129,11 +129,11 @@
       "allDay": false,
       "venue": "Egyptian Theatre",
       "area": "328 Main Street",
-      "price": "Tickets — dollar amount not published",
+      "price": "House seats $40–$50. Preferred and cabaret cost more.",
       "category": "arts",
       "imageUrl": "/whats-happening-park-city/photos/flyers/park-city-cirque-2026.webp",
       "detailPath": "#/events/park-city-cirque-2026",
-      "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
+      "sourceUrl": "https://tickets.egyptiantheatrecompany.org/tickets/462913"
     },
     {
       "id": "library-noon-year-2026",
@@ -344,20 +344,6 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/a-talent-for-murder-2026.webp",
       "detailPath": "#/events/talent-for-murder-2026",
       "sourceUrl": "https://parkcityfilm.org/film/a-talent-for-murder/"
-    },
-    {
-      "id": "alley-cats-2026",
-      "title": "Christmas with The Alley Cats",
-      "start": "2026-12-19T19:00:00-07:00",
-      "end": "2026-12-19T19:00:00-07:00",
-      "allDay": false,
-      "venue": "Avon Theater",
-      "area": "94 South Main Street, Heber City",
-      "price": "From $35 to $45",
-      "category": "music",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/alley-cats-2026.webp",
-      "detailPath": "#/events/alley-cats-2026",
-      "sourceUrl": "https://www.hebervalleyentertainment.com/events/christmas-with-the-alley-cats-doo-wop"
     },
     {
       "id": "library-christmas-story-2026",
