@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T02:35:25-07:00",
+  "generatedAt": "2026-12-21T02:31:36-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
-    "snow-globe-stroll-2026",
-    "window-contest-2026",
-    "holiday-singalong-2026",
+    "kurt-bestor-2026",
+    "olympic-winterfest-2026",
+    "park-city-cirque-2026",
     "giving-machine-2026",
-    "talent-for-murder-2026"
+    "north-pole-express-2026"
   ],
   "events": [
     {
@@ -50,20 +50,6 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/between-the-lines.webp",
       "detailPath": "#/events/between-the-lines",
       "sourceUrl": "https://kimballartcenter.org/exhibition/between-the-lines/"
-    },
-    {
-      "id": "holiday-singalong-2026",
-      "title": "Holiday Sing-A-Long Spectacular",
-      "start": "2026-12-11T20:00:00-07:00",
-      "end": "2026-12-11T20:00:00-07:00",
-      "allDay": false,
-      "venue": "Egyptian Theatre",
-      "area": "328 Main Street",
-      "price": "House seats $35–$45 adult, $30–$40 youth. Preferred and cabaret cost more.",
-      "category": "family",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/holiday-singalong-2026.webp",
-      "detailPath": "#/events/holiday-singalong-2026",
-      "sourceUrl": "https://tickets.egyptiantheatrecompany.org/location/egyptian-theatre-park-city"
     },
     {
       "id": "library-game-night-2026",
@@ -330,20 +316,6 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/egyptian-judy-collins-sweet-judy-blue-eyes-farewell-2027-02-18.webp",
       "detailPath": "#/events/egyptian-judy-collins-sweet-judy-blue-eyes-farewell-2027-02-18",
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows/event/judy-collins-sweet-judy-blue-eyes-farewell-462418"
-    },
-    {
-      "id": "talent-for-murder-2026",
-      "title": "A Talent for Murder",
-      "start": "2026-12-18T19:00:00-07:00",
-      "end": "2026-12-18T19:00:00-07:00",
-      "allDay": false,
-      "venue": "Jim Santy Auditorium",
-      "area": "1255 Park Avenue",
-      "price": "Free",
-      "category": "arts",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/a-talent-for-murder-2026.webp",
-      "detailPath": "#/events/talent-for-murder-2026",
-      "sourceUrl": "https://parkcityfilm.org/film/a-talent-for-murder/"
     },
     {
       "id": "library-christmas-story-2026",
