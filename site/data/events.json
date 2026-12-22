@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T02:31:36-07:00",
+  "generatedAt": "2026-12-22T02:31:57-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "kurt-bestor-2026",
@@ -52,20 +52,6 @@
       "sourceUrl": "https://kimballartcenter.org/exhibition/between-the-lines/"
     },
     {
-      "id": "library-game-night-2026",
-      "title": "Family Game Night",
-      "start": "2026-12-21T18:00:00-07:00",
-      "end": "2026-12-21T18:00:00-07:00",
-      "allDay": false,
-      "venue": "Park City Library",
-      "area": "1255 Park Avenue",
-      "price": "Free",
-      "category": "family",
-      "imageUrl": "/whats-happening-park-city/photos/library.webp",
-      "detailPath": "#/events/library-game-night-2026",
-      "sourceUrl": "https://parkcity.events.mylibrary.digital/series?sn=Winter+Break+Events"
-    },
-    {
       "id": "kurt-bestor-2026",
       "title": "Kurt Bestor with The National Parks",
       "start": "2026-12-23T20:00:00-07:00",
@@ -92,6 +78,34 @@
       "imageUrl": "/whats-happening-park-city/photos/pcm.webp",
       "detailPath": "#/events/pcm-torchlight-2026",
       "sourceUrl": "https://www.visitparkcity.com/events/"
+    },
+    {
+      "id": "canyons-torchlight-2026",
+      "title": "Christmas Eve Torchlight Parade",
+      "start": "2026-12-24T15:00:00-07:00",
+      "end": "2026-12-24T18:45:00-07:00",
+      "allDay": false,
+      "venue": "Canyons Village Ski Beach",
+      "area": "Canyons Village",
+      "price": "Price not stated",
+      "category": "family",
+      "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
+      "detailPath": "#/events/canyons-torchlight-2026",
+      "sourceUrl": "https://cvma.com/events/"
+    },
+    {
+      "id": "sauci-airstream-2026",
+      "title": "SAUCI at the Airstream",
+      "start": "2026-12-25T14:00:00-07:00",
+      "end": "2026-12-25T17:00:00-07:00",
+      "allDay": false,
+      "venue": "Après at the Airstream",
+      "area": "4000 Canyon Resort Drive, Canyons Village",
+      "price": "Free",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
+      "detailPath": "#/events/sauci-airstream-2026",
+      "sourceUrl": "https://mountaintownmusic.org/show/apres-at-the-airstream-49/"
     },
     {
       "id": "olympic-winterfest-2026",
