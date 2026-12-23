@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:31:57-07:00",
+  "generatedAt": "2026-12-23T02:34:44-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "kurt-bestor-2026",
@@ -106,6 +106,20 @@
       "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
       "detailPath": "#/events/sauci-airstream-2026",
       "sourceUrl": "https://mountaintownmusic.org/show/apres-at-the-airstream-49/"
+    },
+    {
+      "id": "hidden-ace-brunch-2026",
+      "title": "Hidden Ace Sunday Brunch",
+      "start": "2026-12-27T08:00:00-07:00",
+      "end": "2026-12-27T14:00:00-07:00",
+      "allDay": false,
+      "venue": "Hidden Ace",
+      "area": "1702 Glencoe Mountain Way, Deer Valley",
+      "price": "Cover charge not stated",
+      "category": "food",
+      "imageUrl": "/whats-happening-park-city/photos/deer-valley.webp",
+      "detailPath": "#/events/hidden-ace-brunch-2026",
+      "sourceUrl": "https://www.hiddenacedv.com/menus/"
     },
     {
       "id": "olympic-winterfest-2026",
@@ -330,20 +344,6 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/egyptian-judy-collins-sweet-judy-blue-eyes-farewell-2027-02-18.webp",
       "detailPath": "#/events/egyptian-judy-collins-sweet-judy-blue-eyes-farewell-2027-02-18",
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows/event/judy-collins-sweet-judy-blue-eyes-farewell-462418"
-    },
-    {
-      "id": "library-christmas-story-2026",
-      "title": "A Christmas Story",
-      "start": "2026-12-22T16:00:00-07:00",
-      "end": "2026-12-22T16:00:00-07:00",
-      "allDay": false,
-      "venue": "Park City Library",
-      "area": "1255 Park Avenue",
-      "price": "Fee not stated",
-      "category": "family",
-      "imageUrl": "/whats-happening-park-city/photos/library.webp",
-      "detailPath": "#/events/library-christmas-story-2026",
-      "sourceUrl": "https://parkcity.events.mylibrary.digital/"
     },
     {
       "id": "egyptian-footloose-2027-02-24",
