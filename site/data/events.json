@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T02:33:28-07:00",
+  "generatedAt": "2026-12-26T02:33:45-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
-    "kurt-bestor-2026",
+    "snow-globe-stroll-2026",
     "olympic-winterfest-2026",
     "park-city-cirque-2026",
     "giving-machine-2026",
@@ -24,20 +24,6 @@
       "sourceUrl": "https://historicparkcityutah.com/snow-globe-stroll"
     },
     {
-      "id": "window-contest-2026",
-      "title": "Holiday Window Display Contest",
-      "start": "2026-11-28T00:00:00-07:00",
-      "end": "2026-11-28T23:59:00-07:00",
-      "allDay": true,
-      "venue": "Main Street storefronts",
-      "area": "Main Street",
-      "price": "Free",
-      "category": "community",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/window-contest-2026.webp",
-      "detailPath": "#/events/window-contest-2026",
-      "sourceUrl": "https://historicparkcityutah.com/events/holiday-window-display-contest"
-    },
-    {
       "id": "between-the-lines",
       "title": "Between the Lines",
       "start": "2026-11-28T00:00:00-07:00",
@@ -50,34 +36,6 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/between-the-lines.webp",
       "detailPath": "#/events/between-the-lines",
       "sourceUrl": "https://kimballartcenter.org/exhibition/between-the-lines/"
-    },
-    {
-      "id": "kurt-bestor-2026",
-      "title": "Kurt Bestor with The National Parks",
-      "start": "2026-12-23T20:00:00-07:00",
-      "end": "2026-12-23T20:00:00-07:00",
-      "allDay": false,
-      "venue": "Egyptian Theatre",
-      "area": "328 Main Street",
-      "price": "House seats $50 Wed–Thu, $55 Fri. Preferred and cabaret cost more.",
-      "category": "music",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/kurt-bestor-2026.webp",
-      "detailPath": "#/events/kurt-bestor-2026",
-      "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows/event/kurt-bestor-with-special-guests-limited-seating-available-462923"
-    },
-    {
-      "id": "sauci-airstream-2026",
-      "title": "SAUCI at the Airstream",
-      "start": "2026-12-25T14:00:00-07:00",
-      "end": "2026-12-25T17:00:00-07:00",
-      "allDay": false,
-      "venue": "Après at the Airstream",
-      "area": "4000 Canyon Resort Drive, Canyons Village",
-      "price": "Free",
-      "category": "music",
-      "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
-      "detailPath": "#/events/sauci-airstream-2026",
-      "sourceUrl": "https://mountaintownmusic.org/show/apres-at-the-airstream-49/"
     },
     {
       "id": "hidden-ace-brunch-2026",
