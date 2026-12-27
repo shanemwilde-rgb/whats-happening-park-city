@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T02:33:45-07:00",
+  "generatedAt": "2026-12-27T02:26:05-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "snow-globe-stroll-2026",
-    "olympic-winterfest-2026",
-    "park-city-cirque-2026",
-    "giving-machine-2026",
-    "north-pole-express-2026"
+    "between-the-lines",
+    "canyons-holiday-happenings-2026",
+    "cav3man-airstream-2027",
+    "toast-bread-2027"
   ],
   "events": [
     {
@@ -50,6 +50,48 @@
       "imageUrl": "/whats-happening-park-city/photos/deer-valley.webp",
       "detailPath": "#/events/hidden-ace-brunch-2026",
       "sourceUrl": "https://www.hiddenacedv.com/menus/"
+    },
+    {
+      "id": "canyons-holiday-happenings-2026",
+      "title": "Park City Holiday Happenings",
+      "start": "2026-12-18T00:00:00-07:00",
+      "end": "2027-01-03T23:59:00-07:00",
+      "allDay": true,
+      "venue": "Canyons Village",
+      "area": "Park City Mountain",
+      "price": "Price not stated",
+      "category": "family",
+      "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
+      "detailPath": "#/events/canyons-holiday-happenings-2026",
+      "sourceUrl": "https://cvma.com/events/"
+    },
+    {
+      "id": "canyons-nye-2026",
+      "title": "New Year's Eve at Canyons Village",
+      "start": "2026-12-31T14:30:00-07:00",
+      "end": "2026-12-31T19:30:00-07:00",
+      "allDay": false,
+      "venue": "The Forum, Canyons Village",
+      "area": "Canyons Village",
+      "price": "Price not stated",
+      "category": "community",
+      "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
+      "detailPath": "#/events/canyons-nye-2026",
+      "sourceUrl": "https://cvma.com/events/"
+    },
+    {
+      "id": "cav3man-airstream-2027",
+      "title": "Cav3man at the Airstream",
+      "start": "2027-01-03T14:00:00-07:00",
+      "end": "2027-01-03T17:00:00-07:00",
+      "allDay": false,
+      "venue": "Après at the Airstream",
+      "area": "4000 Canyon Resort Drive, Canyons Village",
+      "price": "Free",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
+      "detailPath": "#/events/cav3man-airstream-2027",
+      "sourceUrl": "https://mountaintownmusic.org/show/apres-at-the-airstream-16/"
     },
     {
       "id": "olympic-winterfest-2026",
