@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:26:05-07:00",
+  "generatedAt": "2026-12-28T02:35:10-07:00",
   "timezone": "America/Denver",
   "events": [
     {
@@ -184,6 +184,25 @@
         "saturday"
       ],
       "timeLabel": "9:00 p.m.–1:00 a.m."
+    },
+    {
+      "id": "hidden-ace-brunch",
+      "title": "Hidden Ace Sunday Brunch",
+      "start": null,
+      "end": null,
+      "allDay": false,
+      "venue": "Hidden Ace",
+      "area": "1702 Glencoe Mountain Way",
+      "price": "Cover charge not stated",
+      "category": "recurring",
+      "imageUrl": "/whats-happening-park-city/photos/deer-valley.webp",
+      "detailPath": "#/recurring",
+      "sourceUrl": "https://www.hiddenacedv.com/menus/",
+      "pattern": "Every Sunday, 8:00 a.m.–2:00 p.m.",
+      "days": [
+        "sunday"
+      ],
+      "timeLabel": "8:00 a.m.–2:00 p.m."
     }
   ]
 }

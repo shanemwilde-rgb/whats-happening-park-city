@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:26:05-07:00",
+  "generatedAt": "2026-12-28T02:35:10-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "snow-globe-stroll-2026",
@@ -36,20 +36,6 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/between-the-lines.webp",
       "detailPath": "#/events/between-the-lines",
       "sourceUrl": "https://kimballartcenter.org/exhibition/between-the-lines/"
-    },
-    {
-      "id": "hidden-ace-brunch-2026",
-      "title": "Hidden Ace Sunday Brunch",
-      "start": "2026-12-27T08:00:00-07:00",
-      "end": "2026-12-27T14:00:00-07:00",
-      "allDay": false,
-      "venue": "Hidden Ace",
-      "area": "1702 Glencoe Mountain Way, Deer Valley",
-      "price": "Cover charge not stated",
-      "category": "food",
-      "imageUrl": "/whats-happening-park-city/photos/deer-valley.webp",
-      "detailPath": "#/events/hidden-ace-brunch-2026",
-      "sourceUrl": "https://www.hiddenacedv.com/menus/"
     },
     {
       "id": "canyons-holiday-happenings-2026",
