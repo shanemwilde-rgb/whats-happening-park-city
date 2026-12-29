@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:35:10-07:00",
+  "generatedAt": "2026-12-29T02:38:59-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "snow-globe-stroll-2026",
@@ -316,6 +316,104 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/egyptian-young-dubliners-2027-03-04.webp",
       "detailPath": "#/events/egyptian-young-dubliners-2027-03-04",
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
+    },
+    {
+      "id": "deer-valley-holiday-happenings-2026",
+      "title": "Deer Valley Holiday Happenings",
+      "start": "2026-12-24T00:00:00-07:00",
+      "end": "2027-01-02T23:59:00-07:00",
+      "allDay": true,
+      "venue": "Deer Valley Resort",
+      "area": "2250 Deer Valley Drive South",
+      "price": "Most activities complimentary; some ticketed",
+      "category": "family",
+      "imageUrl": "/whats-happening-park-city/photos/deer-valley.webp",
+      "detailPath": "#/events/deer-valley-holiday-happenings-2026",
+      "sourceUrl": "https://www.deervalley.com/things-to-do/events/holiday-happenings"
+    },
+    {
+      "id": "deer-valley-torchlight-2026",
+      "title": "Torchlight Parade and Fireworks at Deer Valley",
+      "start": "2026-12-30T17:30:00-07:00",
+      "end": "2026-12-30T19:30:00-07:00",
+      "allDay": false,
+      "venue": "Snow Park Lodge plaza",
+      "area": "2250 Deer Valley Drive South",
+      "price": "Admission not stated; cider, cocoa, and cookies complimentary",
+      "category": "family",
+      "imageUrl": "/whats-happening-park-city/photos/deer-valley.webp",
+      "detailPath": "#/events/deer-valley-torchlight-2026",
+      "sourceUrl": "https://www.deervalley.com/things-to-do/events/torchlight-parade-12302026"
+    },
+    {
+      "id": "kimball-noon-year-2026",
+      "title": "Noon Year’s Eve at Kimball Art Center",
+      "start": "2026-12-31T11:00:00-07:00",
+      "end": "2026-12-31T12:30:00-07:00",
+      "allDay": false,
+      "venue": "Kimball Art Center",
+      "area": "1251 Kearns Boulevard",
+      "price": "$35 per child; adults free",
+      "category": "family",
+      "imageUrl": "/whats-happening-park-city/photos/kimball-art.webp",
+      "detailPath": "#/events/kimball-noon-year-2026",
+      "sourceUrl": "https://kimballartcenter.org/classes/noon-years-eve-4/"
+    },
+    {
+      "id": "chute-eleven-arcade-fire-2026",
+      "title": "Arcade Fire DJ set at Chute Eleven",
+      "start": "2026-12-30T14:00:00-07:00",
+      "end": "2026-12-30T18:00:00-07:00",
+      "allDay": false,
+      "venue": "Chute Eleven",
+      "area": "9200 Marsac Avenue",
+      "price": "Tickets required; price not stated",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/chute-eleven-arcade-fire-2026.webp",
+      "detailPath": "#/events/chute-eleven-arcade-fire-2026",
+      "sourceUrl": "https://www.deervalley.com/things-to-do/events/slopeside-sets-at-chute-eleven-arcade-fire-123026"
+    },
+    {
+      "id": "chute-eleven-tokimonsta-2026",
+      "title": "TOKiMONSTA at Chute Eleven",
+      "start": "2026-12-31T14:00:00-07:00",
+      "end": "2026-12-31T18:00:00-07:00",
+      "allDay": false,
+      "venue": "Chute Eleven",
+      "area": "9200 Marsac Avenue",
+      "price": "Tickets required; price not stated",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/chute-eleven-tokimonsta-2026.webp",
+      "detailPath": "#/events/chute-eleven-tokimonsta-2026",
+      "sourceUrl": "https://www.deervalley.com/things-to-do/events/slopeside-sets-at-chute-eleven-tokimonsta-123126"
+    },
+    {
+      "id": "chute-eleven-passion-pit-2027",
+      "title": "Passion Pit DJ set at Chute Eleven",
+      "start": "2027-01-01T14:00:00-07:00",
+      "end": "2027-01-01T18:00:00-07:00",
+      "allDay": false,
+      "venue": "Chute Eleven",
+      "area": "9200 Marsac Avenue",
+      "price": "Tickets required; price not stated",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/chute-eleven-passion-pit-2027.webp",
+      "detailPath": "#/events/chute-eleven-passion-pit-2027",
+      "sourceUrl": "https://www.deervalley.com/things-to-do/events/slopeside-sets-at-chute-eleven-passion-pit-010127"
+    },
+    {
+      "id": "chute-eleven-chromeo-2027",
+      "title": "Chromeo DJ set at Chute Eleven",
+      "start": "2027-01-02T14:00:00-07:00",
+      "end": "2027-01-02T18:00:00-07:00",
+      "allDay": false,
+      "venue": "Chute Eleven",
+      "area": "9200 Marsac Avenue",
+      "price": "Tickets required; price not stated",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/chute-eleven-chromeo-2027.webp",
+      "detailPath": "#/events/chute-eleven-chromeo-2027",
+      "sourceUrl": "https://www.deervalley.com/things-to-do/events/slopeside-sets-at-chute-eleven-chromeo-010227"
     }
   ]
 }
