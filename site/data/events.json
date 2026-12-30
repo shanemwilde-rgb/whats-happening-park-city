@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:38:59-07:00",
+  "generatedAt": "2026-12-30T02:27:41-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "snow-globe-stroll-2026",
@@ -414,6 +414,90 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/chute-eleven-chromeo-2027.webp",
       "detailPath": "#/events/chute-eleven-chromeo-2027",
       "sourceUrl": "https://www.deervalley.com/things-to-do/events/slopeside-sets-at-chute-eleven-chromeo-010227"
+    },
+    {
+      "id": "egyptian-an-acoustic-evening-with-matisyahu-2027-03-10",
+      "title": "An Acoustic Evening with Matisyahu",
+      "start": "2027-03-10T00:00:00-07:00",
+      "end": "2027-03-11T23:59:00-07:00",
+      "allDay": true,
+      "venue": "Egyptian Theatre",
+      "area": "328 Main Street",
+      "price": "Tickets — dollar amount not published",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/egyptian-an-acoustic-evening-with-matisyahu-2027-03-10.webp",
+      "detailPath": "#/events/egyptian-an-acoustic-evening-with-matisyahu-2027-03-10",
+      "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
+    },
+    {
+      "id": "winter-break-hail-mary-2026",
+      "title": "Winter Break Film: Project Hail Mary",
+      "start": "2026-12-30T16:00:00-07:00",
+      "end": "2026-12-30T16:00:00-07:00",
+      "allDay": false,
+      "venue": "Jim Santy Auditorium",
+      "area": "1255 Park Avenue",
+      "price": "Free",
+      "category": "family",
+      "imageUrl": "/whats-happening-park-city/photos/library.webp",
+      "detailPath": "#/events/winter-break-hail-mary-2026",
+      "sourceUrl": "https://parkcityfilm.org/film/winter-break-films-week-two-2026/"
+    },
+    {
+      "id": "heber-nye-train-2026",
+      "title": "New Year’s Eve Train",
+      "start": "2026-12-31T21:30:00-07:00",
+      "end": "2027-01-01T00:00:00-07:00",
+      "allDay": false,
+      "venue": "Heber Valley Railroad",
+      "area": "450 South 600 West, Heber City",
+      "price": "VIP tickets $200",
+      "category": "nightlife",
+      "imageUrl": "/whats-happening-park-city/photos/heber.webp",
+      "detailPath": "#/events/heber-nye-train-2026",
+      "sourceUrl": "https://hebervalleyrr.antix.io/event/newyearseve"
+    },
+    {
+      "id": "pfuzz-airstream-2027",
+      "title": "Pfuzz at the Airstream",
+      "start": "2027-01-01T14:00:00-07:00",
+      "end": "2027-01-01T17:00:00-07:00",
+      "allDay": false,
+      "venue": "Après at the Airstream",
+      "area": "4000 Canyon Resort Drive, Canyons Village",
+      "price": "Free",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
+      "detailPath": "#/events/pfuzz-airstream-2027",
+      "sourceUrl": "https://mountaintownmusic.org/show/apres-at-the-airstream-51/"
+    },
+    {
+      "id": "club-kid-2027",
+      "title": "Club Kid at Park City Film",
+      "start": "2027-01-01T19:00:00-07:00",
+      "end": "2027-01-01T19:00:00-07:00",
+      "allDay": false,
+      "venue": "Jim Santy Auditorium",
+      "area": "1255 Park Avenue",
+      "price": "$8 general; $7 students and seniors; $6 members",
+      "category": "arts",
+      "imageUrl": "/whats-happening-park-city/photos/library.webp",
+      "detailPath": "#/events/club-kid-2027",
+      "sourceUrl": "https://parkcityfilm.org/film/club-kid/"
+    },
+    {
+      "id": "dj-don-airstream-2027",
+      "title": "DJ Don at the Airstream",
+      "start": "2027-01-02T14:00:00-07:00",
+      "end": "2027-01-02T17:00:00-07:00",
+      "allDay": false,
+      "venue": "Après at the Airstream",
+      "area": "4000 Canyon Resort Drive, Canyons Village",
+      "price": "Free",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
+      "detailPath": "#/events/dj-don-airstream-2027",
+      "sourceUrl": "https://mountaintownmusic.org/show/apres-at-the-airstream-48/"
     }
   ]
 }
