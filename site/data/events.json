@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:27:41-07:00",
+  "generatedAt": "2026-12-31T02:33:27-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "snow-globe-stroll-2026",
@@ -262,20 +262,6 @@
       "sourceUrl": "https://www.parkrecord.com/2026/11/13/giving-machine-shines-light-on-supporting-nonprofits-through-donations/"
     },
     {
-      "id": "north-pole-express-2026",
-      "title": "North Pole Express",
-      "start": "2026-12-07T17:00:00-07:00",
-      "end": "2026-12-07T17:00:00-07:00",
-      "allDay": false,
-      "venue": "Heber Valley Railroad",
-      "area": "450 South 600 West, Heber City",
-      "price": "Adult fares listed at $50, $55, $70, $100, or $130 by coach.",
-      "category": "family",
-      "imageUrl": "/whats-happening-park-city/photos/heber.webp",
-      "detailPath": "#/events/north-pole-express-2026",
-      "sourceUrl": "https://hebervalleyrr.antix.io/event/northpoleexpress"
-    },
-    {
       "id": "egyptian-judy-collins-sweet-judy-blue-eyes-farewell-2027-02-18",
       "title": "Judy Collins: Sweet Judy Blue Eyes",
       "start": "2027-02-18T20:00:00-07:00",
@@ -332,20 +318,6 @@
       "sourceUrl": "https://www.deervalley.com/things-to-do/events/holiday-happenings"
     },
     {
-      "id": "deer-valley-torchlight-2026",
-      "title": "Torchlight Parade and Fireworks at Deer Valley",
-      "start": "2026-12-30T17:30:00-07:00",
-      "end": "2026-12-30T19:30:00-07:00",
-      "allDay": false,
-      "venue": "Snow Park Lodge plaza",
-      "area": "2250 Deer Valley Drive South",
-      "price": "Admission not stated; cider, cocoa, and cookies complimentary",
-      "category": "family",
-      "imageUrl": "/whats-happening-park-city/photos/deer-valley.webp",
-      "detailPath": "#/events/deer-valley-torchlight-2026",
-      "sourceUrl": "https://www.deervalley.com/things-to-do/events/torchlight-parade-12302026"
-    },
-    {
       "id": "kimball-noon-year-2026",
       "title": "Noon Year’s Eve at Kimball Art Center",
       "start": "2026-12-31T11:00:00-07:00",
@@ -358,20 +330,6 @@
       "imageUrl": "/whats-happening-park-city/photos/kimball-art.webp",
       "detailPath": "#/events/kimball-noon-year-2026",
       "sourceUrl": "https://kimballartcenter.org/classes/noon-years-eve-4/"
-    },
-    {
-      "id": "chute-eleven-arcade-fire-2026",
-      "title": "Arcade Fire DJ set at Chute Eleven",
-      "start": "2026-12-30T14:00:00-07:00",
-      "end": "2026-12-30T18:00:00-07:00",
-      "allDay": false,
-      "venue": "Chute Eleven",
-      "area": "9200 Marsac Avenue",
-      "price": "Tickets required; price not stated",
-      "category": "music",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/chute-eleven-arcade-fire-2026.webp",
-      "detailPath": "#/events/chute-eleven-arcade-fire-2026",
-      "sourceUrl": "https://www.deervalley.com/things-to-do/events/slopeside-sets-at-chute-eleven-arcade-fire-123026"
     },
     {
       "id": "chute-eleven-tokimonsta-2026",
@@ -430,20 +388,6 @@
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
     },
     {
-      "id": "winter-break-hail-mary-2026",
-      "title": "Winter Break Film: Project Hail Mary",
-      "start": "2026-12-30T16:00:00-07:00",
-      "end": "2026-12-30T16:00:00-07:00",
-      "allDay": false,
-      "venue": "Jim Santy Auditorium",
-      "area": "1255 Park Avenue",
-      "price": "Free",
-      "category": "family",
-      "imageUrl": "/whats-happening-park-city/photos/library.webp",
-      "detailPath": "#/events/winter-break-hail-mary-2026",
-      "sourceUrl": "https://parkcityfilm.org/film/winter-break-films-week-two-2026/"
-    },
-    {
       "id": "heber-nye-train-2026",
       "title": "New Year’s Eve Train",
       "start": "2026-12-31T21:30:00-07:00",
@@ -498,6 +442,90 @@
       "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
       "detailPath": "#/events/dj-don-airstream-2027",
       "sourceUrl": "https://mountaintownmusic.org/show/apres-at-the-airstream-48/"
+    },
+    {
+      "id": "jordanelle-first-day-hike-2027",
+      "title": "First Day Hike at Jordanelle",
+      "start": "2027-01-01T10:00:00-07:00",
+      "end": "2027-01-01T11:00:00-07:00",
+      "allDay": false,
+      "venue": "Rock Cliff Recreation Area",
+      "area": "Jordanelle State Park",
+      "price": "No additional fee; regular park entry applies",
+      "category": "outdoors",
+      "imageUrl": "/whats-happening-park-city/photos/jordanelle.webp",
+      "detailPath": "#/events/jordanelle-first-day-hike-2027",
+      "sourceUrl": "https://stateparks.utah.gov/event/first-day-hike/"
+    },
+    {
+      "id": "comedy-night-2027-01-01",
+      "title": "Utah’s Best Comedy Night",
+      "start": "2027-01-01T18:30:00-07:00",
+      "end": "2027-01-01T20:30:00-07:00",
+      "allDay": false,
+      "venue": "The Comedy Bar at Downstairs",
+      "area": "625 Main Street",
+      "price": "From $33.98",
+      "category": "nightlife",
+      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
+      "detailPath": "#/events/comedy-night-2027-01-01",
+      "sourceUrl": "https://www.eventbrite.com/e/friday-january-1-utahs-best-comedy-night-tickets-2006096547777"
+    },
+    {
+      "id": "party-on-the-playa-2027-01-01",
+      "title": "Party on the Playa",
+      "start": "2027-01-01T14:00:00-07:00",
+      "end": "2027-01-01T17:00:00-07:00",
+      "allDay": false,
+      "venue": "Dos Olas, Pendry Park City",
+      "area": "Canyons Village",
+      "price": "Price not stated",
+      "category": "nightlife",
+      "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
+      "detailPath": "#/events/party-on-the-playa-2027-01-01",
+      "sourceUrl": "https://cvma.com/events/"
+    },
+    {
+      "id": "trivia-epc-2027-01-01",
+      "title": "Trivia Night at EPC",
+      "start": "2027-01-01T18:00:00-07:00",
+      "end": "2027-01-01T20:00:00-07:00",
+      "allDay": false,
+      "venue": "EPC at Hyatt Centric Park City",
+      "area": "Canyons Village",
+      "price": "Free",
+      "category": "community",
+      "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
+      "detailPath": "#/events/trivia-epc-2027-01-01",
+      "sourceUrl": "https://cvma.com/events/"
+    },
+    {
+      "id": "comedy-night-2027-01-02",
+      "title": "Utah’s Best Comedy Night",
+      "start": "2027-01-02T18:30:00-07:00",
+      "end": "2027-01-02T20:30:00-07:00",
+      "allDay": false,
+      "venue": "The Comedy Bar at Downstairs",
+      "area": "625 Main Street",
+      "price": "From $33.98",
+      "category": "nightlife",
+      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
+      "detailPath": "#/events/comedy-night-2027-01-02",
+      "sourceUrl": "https://www.eventbrite.com/e/saturday-january-2-utahs-best-comedy-night-tickets-2006096303045"
+    },
+    {
+      "id": "rooftop-apres-2027-01-02",
+      "title": "Rooftop Après with Moët and Chandon",
+      "start": "2027-01-02T15:00:00-07:00",
+      "end": "2027-01-02T19:00:00-07:00",
+      "allDay": false,
+      "venue": "The Pool House Bar and Grille",
+      "area": "Pendry Park City",
+      "price": "Price not stated",
+      "category": "nightlife",
+      "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
+      "detailPath": "#/events/rooftop-apres-2027-01-02",
+      "sourceUrl": "https://cvma.com/events/"
     }
   ]
 }
