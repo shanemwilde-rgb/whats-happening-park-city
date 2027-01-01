@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:33:27-07:00",
+  "generatedAt": "2027-01-01T02:32:36-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "snow-globe-stroll-2026",
@@ -52,20 +52,6 @@
       "sourceUrl": "https://cvma.com/events/"
     },
     {
-      "id": "canyons-nye-2026",
-      "title": "New Year's Eve at Canyons Village",
-      "start": "2026-12-31T14:30:00-07:00",
-      "end": "2026-12-31T19:30:00-07:00",
-      "allDay": false,
-      "venue": "The Forum, Canyons Village",
-      "area": "Canyons Village",
-      "price": "Price not stated",
-      "category": "community",
-      "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
-      "detailPath": "#/events/canyons-nye-2026",
-      "sourceUrl": "https://cvma.com/events/"
-    },
-    {
       "id": "cav3man-airstream-2027",
       "title": "Cav3man at the Airstream",
       "start": "2027-01-03T14:00:00-07:00",
@@ -80,48 +66,6 @@
       "sourceUrl": "https://mountaintownmusic.org/show/apres-at-the-airstream-16/"
     },
     {
-      "id": "olympic-winterfest-2026",
-      "title": "Winterfest at Utah Olympic Park",
-      "start": "2026-12-26T11:00:00-07:00",
-      "end": "2026-12-26T16:00:00-07:00",
-      "allDay": false,
-      "venue": "Utah Olympic Park",
-      "area": "3419 Olympic Parkway",
-      "price": "Activity package $65; tubing or ropes $35; chairlift $25",
-      "category": "family",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/olympic-winterfest-2026.webp",
-      "detailPath": "#/events/olympic-winterfest-2026",
-      "sourceUrl": "https://utaholympiclegacy.org/event/winterfest-utah-olympic-park-2026/"
-    },
-    {
-      "id": "park-city-cirque-2026",
-      "title": "Park City Cirque",
-      "start": "2026-12-26T20:00:00-07:00",
-      "end": "2026-12-26T20:00:00-07:00",
-      "allDay": false,
-      "venue": "Egyptian Theatre",
-      "area": "328 Main Street",
-      "price": "House seats $40–$50. Preferred and cabaret cost more.",
-      "category": "arts",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/park-city-cirque-2026.webp",
-      "detailPath": "#/events/park-city-cirque-2026",
-      "sourceUrl": "https://tickets.egyptiantheatrecompany.org/tickets/462913"
-    },
-    {
-      "id": "library-noon-year-2026",
-      "title": "Family NOON Year’s Eve Party",
-      "start": "2026-12-31T11:00:00-07:00",
-      "end": "2026-12-31T11:00:00-07:00",
-      "allDay": false,
-      "venue": "Park City Library",
-      "area": "1255 Park Avenue",
-      "price": "Free",
-      "category": "family",
-      "imageUrl": "/whats-happening-park-city/photos/library.webp",
-      "detailPath": "#/events/library-noon-year-2026",
-      "sourceUrl": "https://parkcity.events.mylibrary.digital/series?sn=Winter+Break+Events"
-    },
-    {
       "id": "toast-bread-2027",
       "title": "TOAST, the Best of Bread",
       "start": "2027-01-01T20:00:00-07:00",
@@ -129,11 +73,11 @@
       "allDay": false,
       "venue": "Egyptian Theatre",
       "area": "328 Main Street",
-      "price": "Tickets — dollar amount not published",
+      "price": "Friday house seats $50; Saturday house seats $55. Both nights sold out to the public.",
       "category": "music",
       "imageUrl": "/whats-happening-park-city/photos/flyers/toast-bread-2027.webp",
       "detailPath": "#/events/toast-bread-2027",
-      "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
+      "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows/event/toast-the-best-of-bread-464026"
     },
     {
       "id": "wailers-2027",
@@ -248,20 +192,6 @@
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
     },
     {
-      "id": "giving-machine-2026",
-      "title": "Light the World Giving Machine",
-      "start": "2026-12-07T00:00:00-07:00",
-      "end": "2026-12-31T23:59:00-07:00",
-      "allDay": true,
-      "venue": "Snow Creek courtyard",
-      "area": "1500 Snow Creek Drive",
-      "price": "Free to visit. Gifts on the machine are $5–$150.",
-      "category": "community",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/giving-machine-2026.webp",
-      "detailPath": "#/events/giving-machine-2026",
-      "sourceUrl": "https://www.parkrecord.com/2026/11/13/giving-machine-shines-light-on-supporting-nonprofits-through-donations/"
-    },
-    {
       "id": "egyptian-judy-collins-sweet-judy-blue-eyes-farewell-2027-02-18",
       "title": "Judy Collins: Sweet Judy Blue Eyes",
       "start": "2027-02-18T20:00:00-07:00",
@@ -318,34 +248,6 @@
       "sourceUrl": "https://www.deervalley.com/things-to-do/events/holiday-happenings"
     },
     {
-      "id": "kimball-noon-year-2026",
-      "title": "Noon Year’s Eve at Kimball Art Center",
-      "start": "2026-12-31T11:00:00-07:00",
-      "end": "2026-12-31T12:30:00-07:00",
-      "allDay": false,
-      "venue": "Kimball Art Center",
-      "area": "1251 Kearns Boulevard",
-      "price": "$35 per child; adults free",
-      "category": "family",
-      "imageUrl": "/whats-happening-park-city/photos/kimball-art.webp",
-      "detailPath": "#/events/kimball-noon-year-2026",
-      "sourceUrl": "https://kimballartcenter.org/classes/noon-years-eve-4/"
-    },
-    {
-      "id": "chute-eleven-tokimonsta-2026",
-      "title": "TOKiMONSTA at Chute Eleven",
-      "start": "2026-12-31T14:00:00-07:00",
-      "end": "2026-12-31T18:00:00-07:00",
-      "allDay": false,
-      "venue": "Chute Eleven",
-      "area": "9200 Marsac Avenue",
-      "price": "Tickets required; price not stated",
-      "category": "music",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/chute-eleven-tokimonsta-2026.webp",
-      "detailPath": "#/events/chute-eleven-tokimonsta-2026",
-      "sourceUrl": "https://www.deervalley.com/things-to-do/events/slopeside-sets-at-chute-eleven-tokimonsta-123126"
-    },
-    {
       "id": "chute-eleven-passion-pit-2027",
       "title": "Passion Pit DJ set at Chute Eleven",
       "start": "2027-01-01T14:00:00-07:00",
@@ -388,20 +290,6 @@
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
     },
     {
-      "id": "heber-nye-train-2026",
-      "title": "New Year’s Eve Train",
-      "start": "2026-12-31T21:30:00-07:00",
-      "end": "2027-01-01T00:00:00-07:00",
-      "allDay": false,
-      "venue": "Heber Valley Railroad",
-      "area": "450 South 600 West, Heber City",
-      "price": "VIP tickets $200",
-      "category": "nightlife",
-      "imageUrl": "/whats-happening-park-city/photos/heber.webp",
-      "detailPath": "#/events/heber-nye-train-2026",
-      "sourceUrl": "https://hebervalleyrr.antix.io/event/newyearseve"
-    },
-    {
       "id": "pfuzz-airstream-2027",
       "title": "Pfuzz at the Airstream",
       "start": "2027-01-01T14:00:00-07:00",
@@ -442,20 +330,6 @@
       "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
       "detailPath": "#/events/dj-don-airstream-2027",
       "sourceUrl": "https://mountaintownmusic.org/show/apres-at-the-airstream-48/"
-    },
-    {
-      "id": "jordanelle-first-day-hike-2027",
-      "title": "First Day Hike at Jordanelle",
-      "start": "2027-01-01T10:00:00-07:00",
-      "end": "2027-01-01T11:00:00-07:00",
-      "allDay": false,
-      "venue": "Rock Cliff Recreation Area",
-      "area": "Jordanelle State Park",
-      "price": "No additional fee; regular park entry applies",
-      "category": "outdoors",
-      "imageUrl": "/whats-happening-park-city/photos/jordanelle.webp",
-      "detailPath": "#/events/jordanelle-first-day-hike-2027",
-      "sourceUrl": "https://stateparks.utah.gov/event/first-day-hike/"
     },
     {
       "id": "comedy-night-2027-01-01",
@@ -526,6 +400,76 @@
       "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
       "detailPath": "#/events/rooftop-apres-2027-01-02",
       "sourceUrl": "https://cvma.com/events/"
+    },
+    {
+      "id": "beat-sessions-dj-drew-2027",
+      "title": "Beat Sessions with DJ Drew",
+      "start": "2027-01-01T21:00:00-07:00",
+      "end": "2027-01-01T21:00:00-07:00",
+      "allDay": false,
+      "venue": "Downstairs",
+      "area": "625 Main Street",
+      "price": "$5 plus fees",
+      "category": "nightlife",
+      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
+      "detailPath": "#/events/beat-sessions-dj-drew-2027",
+      "sourceUrl": "https://historicparkcityutah.com/events/beat-sessions-with-dj-drew-at-downstairs"
+    },
+    {
+      "id": "noir-nights-simba-sax-2027",
+      "title": "Noir Nights with DJ Simba Sax",
+      "start": "2027-01-01T21:30:00-07:00",
+      "end": "2027-01-02T01:00:00-07:00",
+      "allDay": false,
+      "venue": "Velvet Room",
+      "area": "268 Main Street",
+      "price": "Free guest list before 10 p.m.; tables by reservation",
+      "category": "nightlife",
+      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
+      "detailPath": "#/events/noir-nights-simba-sax-2027",
+      "sourceUrl": "https://historicparkcityutah.com/events/noir-nights-with-dj-simba-sax-at-velvet-room"
+    },
+    {
+      "id": "set-saturdays-j-woodz-2027",
+      "title": "Set Saturdays with DJ J-Woodz",
+      "start": "2027-01-02T21:00:00-07:00",
+      "end": "2027-01-02T21:00:00-07:00",
+      "allDay": false,
+      "venue": "Downstairs",
+      "area": "625 Main Street",
+      "price": "$10 plus fees",
+      "category": "nightlife",
+      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
+      "detailPath": "#/events/set-saturdays-j-woodz-2027",
+      "sourceUrl": "https://historicparkcityutah.com/events/set-saturdays-with-dj-j-woodz-at-downstairs-2"
+    },
+    {
+      "id": "noir-nights-thmpsn-2027",
+      "title": "Noir Nights with THMPSN",
+      "start": "2027-01-02T21:30:00-07:00",
+      "end": "2027-01-03T01:00:00-07:00",
+      "allDay": false,
+      "venue": "Velvet Room",
+      "area": "268 Main Street",
+      "price": "Free guest list before 10 p.m.; tables by reservation",
+      "category": "nightlife",
+      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
+      "detailPath": "#/events/noir-nights-thmpsn-2027",
+      "sourceUrl": "https://historicparkcityutah.com/events/noir-nights-with-thmpsn-at-velvet-room"
+    },
+    {
+      "id": "alpine-cocktail-class-2027",
+      "title": "Holiday Cocktail Experience with Alpine Distilling",
+      "start": "2027-01-03T15:30:00-07:00",
+      "end": "2027-01-03T17:00:00-07:00",
+      "allDay": false,
+      "venue": "Deer Valley Plaza Building",
+      "area": "1375 Deer Valley Drive South",
+      "price": "$95",
+      "category": "food",
+      "imageUrl": "/whats-happening-park-city/photos/deer-valley.webp",
+      "detailPath": "#/events/alpine-cocktail-class-2027",
+      "sourceUrl": "https://www.deervalley.com/things-to-do/events/creative-academy-holiday-cocktail-experience-with-alpine-distilling-010327"
     }
   ]
 }
