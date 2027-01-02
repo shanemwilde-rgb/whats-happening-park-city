@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:32:36-07:00",
+  "generatedAt": "2027-01-02T02:28:44-07:00",
   "timezone": "America/Denver",
   "top5Weekend": [
     "snow-globe-stroll-2026",
@@ -248,20 +248,6 @@
       "sourceUrl": "https://www.deervalley.com/things-to-do/events/holiday-happenings"
     },
     {
-      "id": "chute-eleven-passion-pit-2027",
-      "title": "Passion Pit DJ set at Chute Eleven",
-      "start": "2027-01-01T14:00:00-07:00",
-      "end": "2027-01-01T18:00:00-07:00",
-      "allDay": false,
-      "venue": "Chute Eleven",
-      "area": "9200 Marsac Avenue",
-      "price": "Tickets required; price not stated",
-      "category": "music",
-      "imageUrl": "/whats-happening-park-city/photos/flyers/chute-eleven-passion-pit-2027.webp",
-      "detailPath": "#/events/chute-eleven-passion-pit-2027",
-      "sourceUrl": "https://www.deervalley.com/things-to-do/events/slopeside-sets-at-chute-eleven-passion-pit-010127"
-    },
-    {
       "id": "chute-eleven-chromeo-2027",
       "title": "Chromeo DJ set at Chute Eleven",
       "start": "2027-01-02T14:00:00-07:00",
@@ -288,20 +274,6 @@
       "imageUrl": "/whats-happening-park-city/photos/flyers/egyptian-an-acoustic-evening-with-matisyahu-2027-03-10.webp",
       "detailPath": "#/events/egyptian-an-acoustic-evening-with-matisyahu-2027-03-10",
       "sourceUrl": "https://parkcityshows.com/shows-ticketing/upcoming-shows"
-    },
-    {
-      "id": "pfuzz-airstream-2027",
-      "title": "Pfuzz at the Airstream",
-      "start": "2027-01-01T14:00:00-07:00",
-      "end": "2027-01-01T17:00:00-07:00",
-      "allDay": false,
-      "venue": "Après at the Airstream",
-      "area": "4000 Canyon Resort Drive, Canyons Village",
-      "price": "Free",
-      "category": "music",
-      "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
-      "detailPath": "#/events/pfuzz-airstream-2027",
-      "sourceUrl": "https://mountaintownmusic.org/show/apres-at-the-airstream-51/"
     },
     {
       "id": "club-kid-2027",
@@ -332,48 +304,6 @@
       "sourceUrl": "https://mountaintownmusic.org/show/apres-at-the-airstream-48/"
     },
     {
-      "id": "comedy-night-2027-01-01",
-      "title": "Utah’s Best Comedy Night",
-      "start": "2027-01-01T18:30:00-07:00",
-      "end": "2027-01-01T20:30:00-07:00",
-      "allDay": false,
-      "venue": "The Comedy Bar at Downstairs",
-      "area": "625 Main Street",
-      "price": "From $33.98",
-      "category": "nightlife",
-      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
-      "detailPath": "#/events/comedy-night-2027-01-01",
-      "sourceUrl": "https://www.eventbrite.com/e/friday-january-1-utahs-best-comedy-night-tickets-2006096547777"
-    },
-    {
-      "id": "party-on-the-playa-2027-01-01",
-      "title": "Party on the Playa",
-      "start": "2027-01-01T14:00:00-07:00",
-      "end": "2027-01-01T17:00:00-07:00",
-      "allDay": false,
-      "venue": "Dos Olas, Pendry Park City",
-      "area": "Canyons Village",
-      "price": "Price not stated",
-      "category": "nightlife",
-      "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
-      "detailPath": "#/events/party-on-the-playa-2027-01-01",
-      "sourceUrl": "https://cvma.com/events/"
-    },
-    {
-      "id": "trivia-epc-2027-01-01",
-      "title": "Trivia Night at EPC",
-      "start": "2027-01-01T18:00:00-07:00",
-      "end": "2027-01-01T20:00:00-07:00",
-      "allDay": false,
-      "venue": "EPC at Hyatt Centric Park City",
-      "area": "Canyons Village",
-      "price": "Free",
-      "category": "community",
-      "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
-      "detailPath": "#/events/trivia-epc-2027-01-01",
-      "sourceUrl": "https://cvma.com/events/"
-    },
-    {
       "id": "comedy-night-2027-01-02",
       "title": "Utah’s Best Comedy Night",
       "start": "2027-01-02T18:30:00-07:00",
@@ -402,34 +332,6 @@
       "sourceUrl": "https://cvma.com/events/"
     },
     {
-      "id": "beat-sessions-dj-drew-2027",
-      "title": "Beat Sessions with DJ Drew",
-      "start": "2027-01-01T21:00:00-07:00",
-      "end": "2027-01-01T21:00:00-07:00",
-      "allDay": false,
-      "venue": "Downstairs",
-      "area": "625 Main Street",
-      "price": "$5 plus fees",
-      "category": "nightlife",
-      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
-      "detailPath": "#/events/beat-sessions-dj-drew-2027",
-      "sourceUrl": "https://historicparkcityutah.com/events/beat-sessions-with-dj-drew-at-downstairs"
-    },
-    {
-      "id": "noir-nights-simba-sax-2027",
-      "title": "Noir Nights with DJ Simba Sax",
-      "start": "2027-01-01T21:30:00-07:00",
-      "end": "2027-01-02T01:00:00-07:00",
-      "allDay": false,
-      "venue": "Velvet Room",
-      "area": "268 Main Street",
-      "price": "Free guest list before 10 p.m.; tables by reservation",
-      "category": "nightlife",
-      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
-      "detailPath": "#/events/noir-nights-simba-sax-2027",
-      "sourceUrl": "https://historicparkcityutah.com/events/noir-nights-with-dj-simba-sax-at-velvet-room"
-    },
-    {
       "id": "set-saturdays-j-woodz-2027",
       "title": "Set Saturdays with DJ J-Woodz",
       "start": "2027-01-02T21:00:00-07:00",
@@ -439,7 +341,7 @@
       "area": "625 Main Street",
       "price": "$10 plus fees",
       "category": "nightlife",
-      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/set-saturdays-j-woodz-2027.webp",
       "detailPath": "#/events/set-saturdays-j-woodz-2027",
       "sourceUrl": "https://historicparkcityutah.com/events/set-saturdays-with-dj-j-woodz-at-downstairs-2"
     },
@@ -453,7 +355,7 @@
       "area": "268 Main Street",
       "price": "Free guest list before 10 p.m.; tables by reservation",
       "category": "nightlife",
-      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
+      "imageUrl": "/whats-happening-park-city/photos/flyers/noir-nights-thmpsn-2027.webp",
       "detailPath": "#/events/noir-nights-thmpsn-2027",
       "sourceUrl": "https://historicparkcityutah.com/events/noir-nights-with-thmpsn-at-velvet-room"
     },
@@ -470,6 +372,90 @@
       "imageUrl": "/whats-happening-park-city/photos/deer-valley.webp",
       "detailPath": "#/events/alpine-cocktail-class-2027",
       "sourceUrl": "https://www.deervalley.com/things-to-do/events/creative-academy-holiday-cocktail-experience-with-alpine-distilling-010327"
+    },
+    {
+      "id": "little-artists-tote-2027",
+      "title": "Little Artists: Design Your Own Canvas Tote",
+      "start": "2027-01-02T15:30:00-07:00",
+      "end": "2027-01-02T17:00:00-07:00",
+      "allDay": false,
+      "venue": "Deer Valley Plaza Building",
+      "area": "1375 Deer Valley Drive South",
+      "price": "Price not stated",
+      "category": "family",
+      "imageUrl": "/whats-happening-park-city/photos/deer-valley.webp",
+      "detailPath": "#/events/little-artists-tote-2027",
+      "sourceUrl": "https://www.deervalley.com/things-to-do/events/creative-academy-little-artists-design-your-own-canvas-tote-010227"
+    },
+    {
+      "id": "simba-sax-pendry-2027",
+      "title": "Simba Sax at Pendry Pool House",
+      "start": "2027-01-02T15:00:00-07:00",
+      "end": "2027-01-02T19:00:00-07:00",
+      "allDay": false,
+      "venue": "Pendry Pool House",
+      "area": "2417 West High Mountain Road, Plaza Level",
+      "price": "Free",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
+      "detailPath": "#/events/simba-sax-pendry-2027",
+      "sourceUrl": "https://mountaintownmusic.org/show/simba-sax-4/"
+    },
+    {
+      "id": "nate-robinson-pendry-2027",
+      "title": "Nate Robinson at Après Pendry",
+      "start": "2027-01-02T17:00:00-07:00",
+      "end": "2027-01-02T20:00:00-07:00",
+      "allDay": false,
+      "venue": "Après Pendry",
+      "area": "2417 West High Mountain Road, Plaza Level",
+      "price": "Free",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/canyons.webp",
+      "detailPath": "#/events/nate-robinson-pendry-2027",
+      "sourceUrl": "https://mountaintownmusic.org/show/nate-robinson-22/"
+    },
+    {
+      "id": "spur-live-music-2027-01-02",
+      "title": "Live Music at The Spur",
+      "start": "2027-01-02T20:00:00-07:00",
+      "end": "2027-01-03T00:00:00-07:00",
+      "allDay": false,
+      "venue": "The Spur Bar and Grill",
+      "area": "352 Main Street",
+      "price": "Cover charge not stated",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
+      "detailPath": "#/events/spur-live-music-2027-01-02",
+      "sourceUrl": "https://historicparkcityutah.com/events/live-music-nightly-at-the-spur"
+    },
+    {
+      "id": "nate-robinson-hidden-ace-2027",
+      "title": "Nate Robinson at Hidden Ace",
+      "start": "2027-01-03T19:00:00-07:00",
+      "end": "2027-01-03T22:00:00-07:00",
+      "allDay": false,
+      "venue": "Hidden Ace",
+      "area": "1702 Glencoe Mountain Way",
+      "price": "Free",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/deer-valley.webp",
+      "detailPath": "#/events/nate-robinson-hidden-ace-2027",
+      "sourceUrl": "https://mountaintownmusic.org/show/nate-robinson-28/"
+    },
+    {
+      "id": "spur-live-music-2027-01-03",
+      "title": "Live Music at The Spur",
+      "start": "2027-01-03T20:00:00-07:00",
+      "end": "2027-01-03T20:00:00-07:00",
+      "allDay": false,
+      "venue": "The Spur Bar and Grill",
+      "area": "352 Main Street",
+      "price": "Cover charge not stated",
+      "category": "music",
+      "imageUrl": "/whats-happening-park-city/photos/main-street.webp",
+      "detailPath": "#/events/spur-live-music-2027-01-03",
+      "sourceUrl": "https://historicparkcityutah.com/events/live-music-nightly-at-the-spur"
     }
   ]
 }
